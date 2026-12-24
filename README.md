@@ -62,7 +62,7 @@ tidak ada stream, playlist, atau konten video.
 
 ### Otomatisasi
 
-- GitHub Actions menjalankan grabber tiap 00:30 & 12:30 WIB, plus bisa
+- GitHub Actions menjalankan grabber tiap 00:30 WIB (1x sehari, horizon 3 hari), plus bisa
   dijalankan manual dari tab Actions (input `days` untuk horizon)
 - Satu sumber gagal/down tidak menggagalkan guide: sumber lain tetap
   diterbitkan dan kegagalannya tercatat di `status.json`
