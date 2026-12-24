@@ -1,13 +1,20 @@
 # EPG Indonesia
 
 <p align="center">
+  <img src="logo.svg" width="128" alt="EPG Indonesia logo">
+</p>
+
+<p align="center">
   <strong>Jadwal acara TV Indonesia format XMLTV, diambil otomatis dari Vidio, Vision+, RCTI+, CubMu, MAXstream, dan Dens.TV.</strong>
 </p>
 
 <p align="center">
   <a href="#cara-pakai"><img src="https://img.shields.io/badge/format-XMLTV-blue" alt="Format XMLTV"></a>
-  <a href="#sumber"><img src="https://img.shields.io/badge/update-2x_sehari-green" alt="Update 2x sehari"></a>
-  <a href="#cara-pakai"><img src="https://img.shields.io/badge/zona_waktu-Asia%2FJakarta_(WIB)-orange" alt="Zona waktu Asia/Jakarta"></a>
+  <a href="#sumber"><img src="https://img.shields.io/badge/sumber-6_layanan-green" alt="6 sumber"></a>
+  <a href="#fitur-utama"><img src="https://img.shields.io/badge/channel-200%2B-orange" alt="200+ channel"></a>
+  <a href="#jadwal-update"><img src="https://img.shields.io/badge/update-2x_sehari-brightgreen" alt="Update 2x sehari"></a>
+  <a href="#fitur-utama"><img src="https://img.shields.io/badge/logo-otomatis-purple" alt="Logo otomatis"></a>
+  <a href="#cara-pakai"><img src="https://img.shields.io/badge/zona_waktu-Asia%2FJakarta_(WIB)-red" alt="Zona waktu Asia/Jakarta"></a>
 </p>
 
 EPG Indonesia adalah guide jadwal acara (Electronic Program Guide) format
@@ -120,6 +127,28 @@ EPG ini (daftar lengkapnya di [`channels.json`](channels.json)):
 #EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 http://contoh-stream-kamu/rcti.m3u8
 ```
+
+## Pemutar yang Cocok
+
+Guide ini XMLTV standar, jadi jalan di pemutar IPTV yang mendukung
+EPG eksternal, misalnya:
+
+- **TiviMate** — tempel link `guide.xml` di pengaturan EPG, logo channel
+  ikut tampil dari ikon EPG / `tvg-logo` playlist
+- **OTT Navigator** — tambahkan sebagai sumber EPG XMLTV
+- **Kodi** (PVR IPTV Simple Client) — isi kolom XMLTV URL
+- **VLC, Televizo, dan pemutar sejenis** — selama mendukung `x-tvg-url`
+  di playlist M3U atau URL EPG terpisah
+
+## Jadwal Update
+
+| Waktu (WIB) | Isi |
+|---|---|
+| 00:30 | Guide 3 hari ke depan dari semua sumber |
+| 12:30 | Guide 3 hari ke depan dari semua sumber, jadwal hari ini diperbarui |
+
+Hasil tiap run bisa dicek di [`status.json`](status.json): waktu
+pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
 
 ## Keterbatasan
 
