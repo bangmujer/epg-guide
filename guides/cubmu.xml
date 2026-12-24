@@ -49,7 +49,7 @@
   <channel id="tvN.id">
     <display-name lang="id">tvN</display-name>
   </channel>
-  <channel id="tvNMOVIES.id">
+  <channel id="tvNMovies.id">
     <display-name lang="id">tvN MOVIES</display-name>
   </channel>
   <programme start="20261225010000 +0700" stop="20261225020000 +0700" channel="ANTV.id">
@@ -3331,115 +3331,115 @@
   <programme start="20261227232500 +0700" stop="20261228004000 +0700" channel="tvN.id">
     <title lang="id">The Practical Guide to Love</title>
   </programme>
-  <programme start="20261225004000 +0700" stop="20261225030500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225004000 +0700" stop="20261225030500 +0700" channel="tvNMovies.id">
     <title lang="id">12.12: The Day</title>
   </programme>
-  <programme start="20261225030500 +0700" stop="20261225045500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225030500 +0700" stop="20261225045500 +0700" channel="tvNMovies.id">
     <title lang="id">Number One</title>
   </programme>
-  <programme start="20261225045500 +0700" stop="20261225065500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225045500 +0700" stop="20261225065500 +0700" channel="tvNMovies.id">
     <title lang="id">New Year Blues</title>
   </programme>
-  <programme start="20261225065500 +0700" stop="20261225085500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225065500 +0700" stop="20261225085500 +0700" channel="tvNMovies.id">
     <title lang="id">Collectors</title>
   </programme>
-  <programme start="20261225085500 +0700" stop="20261225105500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225085500 +0700" stop="20261225105500 +0700" channel="tvNMovies.id">
     <title lang="id">Pilot</title>
   </programme>
-  <programme start="20261225105500 +0700" stop="20261225130000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225105500 +0700" stop="20261225130000 +0700" channel="tvNMovies.id">
     <title lang="id">Gyeong-Ah's Daughter</title>
   </programme>
-  <programme start="20261225130000 +0700" stop="20261225144500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225130000 +0700" stop="20261225144500 +0700" channel="tvNMovies.id">
     <title lang="id">Bear Man</title>
   </programme>
-  <programme start="20261225144500 +0700" stop="20261225171000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225144500 +0700" stop="20261225171000 +0700" channel="tvNMovies.id">
     <title lang="id">12.12: The Day</title>
   </programme>
-  <programme start="20261225171000 +0700" stop="20261225191500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225171000 +0700" stop="20261225191500 +0700" channel="tvNMovies.id">
     <title lang="id">The Man From Nowhere</title>
   </programme>
-  <programme start="20261225191500 +0700" stop="20261225210000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225191500 +0700" stop="20261225210000 +0700" channel="tvNMovies.id">
     <title lang="id">Dr. Cheon And The Lost Talisman</title>
   </programme>
-  <programme start="20261225210000 +0700" stop="20261225230000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225210000 +0700" stop="20261225230000 +0700" channel="tvNMovies.id">
     <title lang="id">Peninsula</title>
   </programme>
-  <programme start="20261225230000 +0700" stop="20261226004500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261225230000 +0700" stop="20261226004500 +0700" channel="tvNMovies.id">
     <title lang="id">Room No. 7</title>
   </programme>
-  <programme start="20261226004500 +0700" stop="20261226025000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226004500 +0700" stop="20261226025000 +0700" channel="tvNMovies.id">
     <title lang="id">Ordinary Person</title>
   </programme>
-  <programme start="20261226025000 +0700" stop="20261226050000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226025000 +0700" stop="20261226050000 +0700" channel="tvNMovies.id">
     <title lang="id">The Old Woman With The Knife</title>
   </programme>
-  <programme start="20261226050000 +0700" stop="20261226065000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226050000 +0700" stop="20261226065000 +0700" channel="tvNMovies.id">
     <title lang="id">Deadman</title>
   </programme>
-  <programme start="20261226065000 +0700" stop="20261226084000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226065000 +0700" stop="20261226084000 +0700" channel="tvNMovies.id">
     <title lang="id">Number One</title>
   </programme>
-  <programme start="20261226084000 +0700" stop="20261226105500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226084000 +0700" stop="20261226105500 +0700" channel="tvNMovies.id">
     <title lang="id">Exhuma</title>
   </programme>
-  <programme start="20261226105500 +0700" stop="20261226130000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226105500 +0700" stop="20261226130000 +0700" channel="tvNMovies.id">
     <title lang="id">The Man From Nowhere</title>
   </programme>
-  <programme start="20261226130000 +0700" stop="20261226150500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226130000 +0700" stop="20261226150500 +0700" channel="tvNMovies.id">
     <title lang="id">Ordinary Person</title>
   </programme>
-  <programme start="20261226150500 +0700" stop="20261226170500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226150500 +0700" stop="20261226170500 +0700" channel="tvNMovies.id">
     <title lang="id">A Millionaire's First Love</title>
   </programme>
-  <programme start="20261226170500 +0700" stop="20261226185500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226170500 +0700" stop="20261226185500 +0700" channel="tvNMovies.id">
     <title lang="id">The Roundup: No Way Out</title>
   </programme>
-  <programme start="20261226185500 +0700" stop="20261226210000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226185500 +0700" stop="20261226210000 +0700" channel="tvNMovies.id">
     <title lang="id">Train To Busan</title>
   </programme>
-  <programme start="20261226210000 +0700" stop="20261226230500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226210000 +0700" stop="20261226230500 +0700" channel="tvNMovies.id">
     <title lang="id">Colony</title>
   </programme>
-  <programme start="20261226230500 +0700" stop="20261227004500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261226230500 +0700" stop="20261227004500 +0700" channel="tvNMovies.id">
     <title lang="id">Hijack 1971</title>
   </programme>
-  <programme start="20261227004500 +0700" stop="20261227024500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227004500 +0700" stop="20261227024500 +0700" channel="tvNMovies.id">
     <title lang="id">Gyeong-Ah's Daughter</title>
   </programme>
-  <programme start="20261227024500 +0700" stop="20261227042500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227024500 +0700" stop="20261227042500 +0700" channel="tvNMovies.id">
     <title lang="id">The Silenced</title>
   </programme>
-  <programme start="20261227042500 +0700" stop="20261227061500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227042500 +0700" stop="20261227061500 +0700" channel="tvNMovies.id">
     <title lang="id">4PM</title>
   </programme>
-  <programme start="20261227061500 +0700" stop="20261227080500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227061500 +0700" stop="20261227080500 +0700" channel="tvNMovies.id">
     <title lang="id">Confession - 2022</title>
   </programme>
-  <programme start="20261227080500 +0700" stop="20261227095000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227080500 +0700" stop="20261227095000 +0700" channel="tvNMovies.id">
     <title lang="id">Secret: Untold Melody</title>
   </programme>
-  <programme start="20261227095000 +0700" stop="20261227112500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227095000 +0700" stop="20261227112500 +0700" channel="tvNMovies.id">
     <title lang="id">Actionhero</title>
   </programme>
-  <programme start="20261227112500 +0700" stop="20261227131000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227112500 +0700" stop="20261227131000 +0700" channel="tvNMovies.id">
     <title lang="id">Room No. 7</title>
   </programme>
-  <programme start="20261227131000 +0700" stop="20261227145500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227131000 +0700" stop="20261227145500 +0700" channel="tvNMovies.id">
     <title lang="id">Dr. Cheon And The Lost Talisman</title>
   </programme>
-  <programme start="20261227145500 +0700" stop="20261227165500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227145500 +0700" stop="20261227165500 +0700" channel="tvNMovies.id">
     <title lang="id">Peninsula</title>
   </programme>
-  <programme start="20261227165500 +0700" stop="20261227190500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227165500 +0700" stop="20261227190500 +0700" channel="tvNMovies.id">
     <title lang="id">Colony</title>
   </programme>
-  <programme start="20261227190500 +0700" stop="20261227210000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227190500 +0700" stop="20261227210000 +0700" channel="tvNMovies.id">
     <title lang="id">Collectors</title>
   </programme>
-  <programme start="20261227210000 +0700" stop="20261227230000 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227210000 +0700" stop="20261227230000 +0700" channel="tvNMovies.id">
     <title lang="id">Omniscient Reader: The Prophecy</title>
   </programme>
-  <programme start="20261227230000 +0700" stop="20261228010500 +0700" channel="tvNMOVIES.id">
+  <programme start="20261227230000 +0700" stop="20261228010500 +0700" channel="tvNMovies.id">
     <title lang="id">Escape From Mogadishu</title>
   </programme>
 </tv>
