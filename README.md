@@ -12,7 +12,7 @@
   <a href="#cara-pakai"><img src="https://img.shields.io/badge/format-XMLTV-blue" alt="Format XMLTV"></a>
   <a href="#sumber"><img src="https://img.shields.io/badge/sumber-6_layanan-green" alt="6 sumber"></a>
   <a href="#fitur-utama"><img src="https://img.shields.io/badge/channel-200%2B-orange" alt="200+ channel"></a>
-  <a href="#jadwal-update"><img src="https://img.shields.io/badge/update-2x_sehari-brightgreen" alt="Update 2x sehari"></a>
+  <a href="#jadwal-update"><img src="https://img.shields.io/badge/update-1x_sehari-brightgreen" alt="Update 1x sehari"></a>
   <a href="#fitur-utama"><img src="https://img.shields.io/badge/logo-otomatis-purple" alt="Logo otomatis"></a>
   <a href="#cara-pakai"><img src="https://img.shields.io/badge/zona_waktu-Asia%2FJakarta_(WIB)-red" alt="Zona waktu Asia/Jakarta"></a>
 </p>
@@ -20,8 +20,8 @@
 EPG Indonesia adalah guide jadwal acara (Electronic Program Guide) format
 XMLTV untuk channel TV Indonesia dan internasional yang tayang di layanan
 streaming Indonesia. Jadwalnya diambil otomatis dari API publik tiap
-layanan, digabung jadi satu guide, dan diperbarui **2x sehari**
-(00:30 & 12:30 WIB) oleh GitHub Actions — tanpa akun, tanpa server
+layanan, digabung jadi satu guide, dan diperbarui **1x sehari**
+(00:30 WIB), horizon 3 hari ke depan oleh GitHub Actions — tanpa akun, tanpa server
 sendiri, tinggal tempel link-nya ke pemutar IPTV.
 
 Semua jam dalam zona **Asia/Jakarta (WIB, +0700)**. Repo ini hanya berisi
@@ -145,7 +145,6 @@ EPG eksternal, misalnya:
 | Waktu (WIB) | Isi |
 |---|---|
 | 00:30 | Guide 3 hari ke depan dari semua sumber |
-| 12:30 | Guide 3 hari ke depan dari semua sumber, jadwal hari ini diperbarui |
 
 Hasil tiap run bisa dicek di [`status.json`](status.json): waktu
 pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
@@ -167,7 +166,7 @@ pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
 
 - [`status.json`](status.json) — status pengambilan terakhir per sumber
 - [`channels.json`](channels.json) — daftar channel + `tvg-id` guide gabungan
-- Guide diperbarui otomatis 2x sehari (00:30 & 12:30 WIB) dari repo
+- Guide diperbarui otomatis 1x sehari (00:30 WIB), horizon 3 hari dari repo
   source terpisah yang tidak dipublikasikan; repo ini hanya berisi
   hasil EPG-nya
 
