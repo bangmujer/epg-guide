@@ -731,8 +731,122 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="AlJazeeraArabic.id">
     <title lang="id">Programme</title>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="AlJazeeraEnglish.id">
-    <title lang="id">News (L)</title>
+  <programme start="20261230000000 +0700" stop="20261230003000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230003000 +0700" stop="20261230010000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Behind the News</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230010500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Summary</title>
+  </programme>
+  <programme start="20261230010500 +0700" stop="20261230020000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Opposite Direction news</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230040000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Harvest Night Show</title>
+  </programme>
+  <programme start="20261230040000 +0700" stop="20261230040500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230040500 +0700" stop="20261230045000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Pan-Maghreb Bulletin</title>
+  </programme>
+  <programme start="20261230045000 +0700" stop="20261230050000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Sports News</title>
+  </programme>
+  <programme start="20261230050000 +0700" stop="20261230050500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230050500 +0700" stop="20261230060000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">The Rest Of The Story</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">The Tech Factor</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230070500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230070500 +0700" stop="20261230080000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Programme</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230083000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Networks</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230090500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230090500 +0700" stop="20261230100000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Opposite Direction news</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230103000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230103000 +0700" stop="20261230110000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Behind the News</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230120000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230120500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Summary</title>
+  </programme>
+  <programme start="20261230120500 +0700" stop="20261230130000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">The Stakeholders</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230143000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">The 9 AM News Show</title>
+  </programme>
+  <programme start="20261230143000 +0700" stop="20261230150000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Diaspora</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230170000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Noon Show</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230170500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Summary</title>
+  </programme>
+  <programme start="20261230170500 +0700" stop="20261230180000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Programme</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230180500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Summary</title>
+  </programme>
+  <programme start="20261230180500 +0700" stop="20261230190000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Opposite Direction news</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Midday Show</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230210500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230210500 +0700" stop="20261230213000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Networks</title>
+  </programme>
+  <programme start="20261230213000 +0700" stop="20261230220000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Programme</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230223000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230223000 +0700" stop="20261230230000 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Buisness Today</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230230500 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">News Bulletin</title>
+  </programme>
+  <programme start="20261230230500 +0700" stop="20261230235950 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Balance Of Power</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="AlJazeeraArabic.id">
+    <title lang="id">Balance Of Power</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="AlJazeeraEnglish.id">
     <title lang="id">101 East: Gen Z Protesters</title>
@@ -1051,9 +1165,6 @@
   </programme>
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="AlJazeeraEnglish.id">
     <title lang="id">101 East: Gen Z Protesters</title>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="BaliTV.id">
-    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="BaliTV.id">
     <title lang="id">The Schedule Is Not Available</title>
@@ -1427,7 +1538,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="BaliTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="BeritaSatu.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="BaliTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="BaliTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="BeritaSatu.id">
@@ -1802,6 +1988,84 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="BeritaSatu.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="BeritaSatu.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
   <programme start="20261225050000 +0700" stop="20261225060000 +0700" channel="BTV.id">
     <title lang="id">Berita Satu Pagi</title>
   </programme>
@@ -2050,9 +2314,6 @@
   </programme>
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="BTV.id">
     <title lang="id">Supercar Championship</title>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="CCTV4.id">
-    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="CCTV4.id">
     <title lang="id">The Schedule Is Not Available</title>
@@ -2426,8 +2687,83 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="CCTV4.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="CGTN.id">
-    <title lang="id">The World Today</title>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="CCTV4.id">
+    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="CGTN.id">
     <title lang="id">Rediscovering China</title>
@@ -3082,6 +3418,9 @@
   </programme>
   <programme start="20261229035950 +0700" stop="20261229035959 +0700" channel="CGTNDocumentary.id">
     <title lang="id">Built On Sand And Sea, Ep 4</title>
+  </programme>
+  <programme start="20261230045950 +0700" stop="20261230045959 +0700" channel="CGTNDocumentary.id">
+    <title lang="id">Fall In Love With Museums, Ep 2</title>
   </programme>
   <programme start="20261225040000 +0700" stop="20261225060000 +0700" channel="ChannelJowo.id">
     <title lang="id">Wayang Orang # Gareng Dadi Ratu Ses2</title>
@@ -3932,9 +4271,6 @@
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="CNA.id">
     <title lang="id">Meet Me There, Ep 3</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="DAAITV.id">
-    <title lang="id">The Schedule Is Not Available</title>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="DAAITV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
@@ -4307,6 +4643,84 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="DAAITV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="DAAITV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
   <programme start="20261225060000 +0700" stop="20261225080000 +0700" channel="DensFoodChannel.id">
     <title lang="id">Live Cooking (Recorded)</title>
   </programme>
@@ -4643,6 +5057,72 @@
   <programme start="20261229230000 +0700" stop="20261229235959 +0700" channel="DensFoodChannel.id">
     <title lang="id">Basic Kitchen</title>
   </programme>
+  <programme start="20261230060000 +0700" stop="20261230080000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Live Cooking (Recorded)</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230083000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Sweet Yummy</title>
+  </programme>
+  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Bulepotan</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230100000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">The Boston</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Dialog Rasa</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Secret Chef Season 2</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230120000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Taste Good</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230130000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Doobydobap</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230140000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Tifficooks</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">People Vs Food</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Kitchen Sanctuary</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">The Drunken Sommelier Food Show</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230173000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Puedess Puoll!</title>
+  </programme>
+  <programme start="20261230173000 +0700" stop="20261230180000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Ngopi Cantik</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Masak Bareng</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Ramen(in)</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230193000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Sweet Yummy</title>
+  </programme>
+  <programme start="20261230193000 +0700" stop="20261230200000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Foodsaurus</title>
+  </programme>
+  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Food Street Festival</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Recipe 30</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Boone Bake</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235959 +0700" channel="DensFoodChannel.id">
+    <title lang="id">Food Stories</title>
+  </programme>
   <programme start="20261225060000 +0700" stop="20261225070000 +0700" channel="DensKnowledge.id">
     <title lang="id">Wild Daily</title>
   </programme>
@@ -4911,6 +5391,60 @@
     <title lang="id">The School Of Life</title>
   </programme>
   <programme start="20261229230000 +0700" stop="20261229235959 +0700" channel="DensKnowledge.id">
+    <title lang="id">Scenic Relaxation</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230070000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Wild Daily</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Tip Top Tricks</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230090000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Big Think</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230100000 +0700" channel="DensKnowledge.id">
+    <title lang="id">SciShow Kids</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="DensKnowledge.id">
+    <title lang="id">World Of Knowledge</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230120000 +0700" channel="DensKnowledge.id">
+    <title lang="id">The School Of Life</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230130000 +0700" channel="DensKnowledge.id">
+    <title lang="id">How Its Your Body?</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230140000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Mengenal Budaya Dunia</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="DensKnowledge.id">
+    <title lang="id">History Crush</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Forever Green</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Kamu Harus Tahu</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Big Think</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230190000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Wild Daily</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230200000 +0700" channel="DensKnowledge.id">
+    <title lang="id">SciShow Kids</title>
+  </programme>
+  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Mengenal Budaya Dunia</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="DensKnowledge.id">
+    <title lang="id">Tip Top Tricks</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="DensKnowledge.id">
+    <title lang="id">The School Of Life</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235959 +0700" channel="DensKnowledge.id">
     <title lang="id">Scenic Relaxation</title>
   </programme>
   <programme start="20261225060000 +0700" stop="20261225063000 +0700" channel="DensLifeStyle.id">
@@ -5237,6 +5771,72 @@
   <programme start="20261229230000 +0700" stop="20261229235959 +0700" channel="DensLifeStyle.id">
     <title lang="id">So Expensive</title>
   </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">The Serious Fitness</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Health Nut Nutrion</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230073000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">MadFit</title>
+  </programme>
+  <programme start="20261230073000 +0700" stop="20261230080000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Healthy Life Tips</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230090000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Lifehack Home!</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230100000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Beautalie</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Roxxsaurus Outfit Style</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230120000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Propertygrams</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230130000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">The Budget Dermatologist</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230133000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Art Of Food</title>
+  </programme>
+  <programme start="20261230133000 +0700" stop="20261230140000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Chocolate Cocoa</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Beauty Within</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Luxorius Things</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Lifehack Home!</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">So Expensive</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Art Of Food</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Chocolate Cocoa</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230200000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Hazariel Costume</title>
+  </programme>
+  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Home Organization</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">Good Place In The World</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="DensLifeStyle.id">
+    <title lang="id">World Tour</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235959 +0700" channel="DensLifeStyle.id">
+    <title lang="id">So Expensive</title>
+  </programme>
   <programme start="20261225060000 +0700" stop="20261225070000 +0700" channel="DensPlay.id">
     <title lang="id">Taste Good</title>
   </programme>
@@ -5540,6 +6140,66 @@
   <programme start="20261229230000 +0700" stop="20261229235959 +0700" channel="DensPlay.id">
     <title lang="id">Before You Buy</title>
   </programme>
+  <programme start="20261230060000 +0700" stop="20261230080000 +0700" channel="DensPlay.id">
+    <title lang="id">Valoverse</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230083000 +0700" channel="DensPlay.id">
+    <title lang="id">Isekai Podcast</title>
+  </programme>
+  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="DensPlay.id">
+    <title lang="id">Main Rasa</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230093000 +0700" channel="DensPlay.id">
+    <title lang="id">Gaming Room</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="DensPlay.id">
+    <title lang="id">Alter Ego Esports</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="DensPlay.id">
+    <title lang="id">Anak Rental</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="DensPlay.id">
+    <title lang="id">Esports Spectator by SL</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230120000 +0700" channel="DensPlay.id">
+    <title lang="id">Isekai Podcast</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230130000 +0700" channel="DensPlay.id">
+    <title lang="id">Cantik-Cantik Gamers</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230140000 +0700" channel="DensPlay.id">
+    <title lang="id">Esports Play &amp; Pro</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="DensPlay.id">
+    <title lang="id">Retro Game Corps</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="DensPlay.id">
+    <title lang="id">Jobbythehong</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="DensPlay.id">
+    <title lang="id">Before You Buy</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="DensPlay.id">
+    <title lang="id">Alter Ego Esports</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="DensPlay.id">
+    <title lang="id">Gaming Room</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="DensPlay.id">
+    <title lang="id">Isekai Podcast</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230200000 +0700" channel="DensPlay.id">
+    <title lang="id">Makmur Jaya Esports</title>
+  </programme>
+  <programme start="20261230200000 +0700" stop="20261230220000 +0700" channel="DensPlay.id">
+    <title lang="id">PlayHub By Queenuts</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="DensPlay.id">
+    <title lang="id">Jobbythehong</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235959 +0700" channel="DensPlay.id">
+    <title lang="id">Before You Buy</title>
+  </programme>
   <programme start="20261225060000 +0700" stop="20261225070000 +0700" channel="DensShowBiz.id">
     <title lang="id">Podcastis Season 2</title>
   </programme>
@@ -5837,8 +6497,59 @@
   <programme start="20261229230000 +0700" stop="20261229235959 +0700" channel="DensShowBiz.id">
     <title lang="id">Actor On Actor</title>
   </programme>
-  <programme start="20261225030000 +0700" stop="20261225053000 +0700" channel="DIMTV.id">
-    <title lang="id">MUSICAL PLATFORMA</title>
+  <programme start="20261230060000 +0700" stop="20261230070000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Peluit Akhir Podcast</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Mora Show by Ruang Cinema</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230090000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Office Hour - All Performance</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230100000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Podcastis Season 1</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Podcast Curiga</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230120000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Sinema Hits</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230130000 +0700" channel="DensShowBiz.id">
+    <title lang="id">100% Warga Konoha</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230150000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Live Streaming</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Mysteri Of Asia</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Cantik-Cantik Gamers</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="DensShowBiz.id">
+    <title lang="id">All Event Liputan</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230190000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Office Hour - All Performance</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230200000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Podcastis Season 1</title>
+  </programme>
+  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Podcast Curiga</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230213000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Kosan MBG</title>
+  </programme>
+  <programme start="20261230213000 +0700" stop="20261230220000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Podcast Terkuat Di Bumi</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="DensShowBiz.id">
+    <title lang="id">Hollywood Insider</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235959 +0700" channel="DensShowBiz.id">
+    <title lang="id">Mysteri Of Asia</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225061500 +0700" channel="DIMTV.id">
     <title lang="id">Breaking News</title>
@@ -6113,8 +6824,44 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="DIMTV.id">
     <title lang="id">A Game On Nerves (12+)</title>
   </programme>
-  <programme start="20261225050200 +0700" stop="20261225053000 +0700" channel="DWTV.id">
-    <title lang="id">The 77 Percent: The Magazine</title>
+  <programme start="20261230000000 +0700" stop="20261230021000 +0700" channel="DIMTV.id">
+    <title lang="id">A Game On Nerves (12+)</title>
+  </programme>
+  <programme start="20261230021000 +0700" stop="20261230053000 +0700" channel="DIMTV.id">
+    <title lang="id">F s Do You Recognize Me (12+)</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230061500 +0700" channel="DIMTV.id">
+    <title lang="id">Breaking News</title>
+  </programme>
+  <programme start="20261230061500 +0700" stop="20261230082000 +0700" channel="DIMTV.id">
+    <title lang="id">F s Shelters. Eight Stories (12+)</title>
+  </programme>
+  <programme start="20261230082000 +0700" stop="20261230101500 +0700" channel="DIMTV.id">
+    <title lang="id">Live Performance</title>
+  </programme>
+  <programme start="20261230101500 +0700" stop="20261230110000 +0700" channel="DIMTV.id">
+    <title lang="id">Breaking News</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230115000 +0700" channel="DIMTV.id">
+    <title lang="id">Virtual Museum Tour</title>
+  </programme>
+  <programme start="20261230115000 +0700" stop="20261230130000 +0700" channel="DIMTV.id">
+    <title lang="id">Making History (12+)</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230131500 +0700" channel="DIMTV.id">
+    <title lang="id">Unexplored Ukraine</title>
+  </programme>
+  <programme start="20261230131500 +0700" stop="20261230140000 +0700" channel="DIMTV.id">
+    <title lang="id">Healthy Choice</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230171000 +0700" channel="DIMTV.id">
+    <title lang="id">Morning at Home</title>
+  </programme>
+  <programme start="20261230171000 +0700" stop="20261230235950 +0700" channel="DIMTV.id">
+    <title lang="id">Tour de Ukraine (12+)</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="DIMTV.id">
+    <title lang="id">Tour de Ukraine (12+)</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="DWTV.id">
     <title lang="id">In Good Shape: The Health Show</title>
@@ -6743,9 +7490,6 @@
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="DWTV.id">
     <title lang="id">Afrimaxx: Pan-African Culture</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="ElshintaTV.id">
-    <title lang="id">The Schedule Is Not Available</title>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="ElshintaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
@@ -7118,11 +7862,83 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="ElshintaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225051400 +0700" channel="France24.id">
-    <title lang="id">News</title>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225051400 +0700" stop="20261225053000 +0700" channel="France24.id">
-    <title lang="id">The 51%</title>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="ElshintaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225054500 +0700" channel="France24.id">
     <title lang="id">News</title>
@@ -7943,9 +8759,6 @@
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="France24.id">
     <title lang="id">People &amp; Profit</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="FREEDOM.id">
-    <title lang="id">The Schedule Is Not Available</title>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="FREEDOM.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
@@ -8318,7 +9131,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="FREEDOM.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="GarudaTV.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="FREEDOM.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="FREEDOM.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="GarudaTV.id">
@@ -8693,7 +9581,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="GarudaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="GoldenEagleCartoon.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="GarudaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="GarudaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="GoldenEagleCartoon.id">
@@ -9068,6 +10031,84 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="GoldenEagleCartoon.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="GoldenEagleCartoon.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
   <programme start="20261225000000 +0700" stop="20261225090000 +0700" channel="JakTV.id">
     <title lang="id">Offline</title>
   </programme>
@@ -9301,9 +10342,6 @@
   </programme>
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="JakTV.id">
     <title lang="id">In Good Shape</title>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="JTVJawaTimurTelevisi.id">
-    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="JTVJawaTimurTelevisi.id">
     <title lang="id">The Schedule Is Not Available</title>
@@ -9677,7 +10715,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="JTVJawaTimurTelevisi.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="MagnaChannel.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="JTVJawaTimurTelevisi.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="JTVJawaTimurTelevisi.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="MagnaChannel.id">
@@ -10052,8 +11165,83 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="MagnaChannel.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225030000 +0700" stop="20261225051000 +0700" channel="MDTV.id">
-    <title lang="id">Top Spot</title>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="MagnaChannel.id">
+    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225051000 +0700" stop="20261225060000 +0700" channel="MDTV.id">
     <title lang="id">Resep Chef Devina</title>
@@ -10222,9 +11410,6 @@
   </programme>
   <programme start="20261228000000 +0700" stop="20261228000500 +0700" channel="MDTV.id">
     <title lang="id">Customs Protection</title>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="MetroTV.id">
-    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="MetroTV.id">
     <title lang="id">The Schedule Is Not Available</title>
@@ -10519,12 +11704,6 @@
   </programme>
   <programme start="20261228235950 +0700" stop="20261228235959 +0700" channel="MetroTV.id">
     <title lang="id">The Schedule Is Not Available</title>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225051500 +0700" channel="NHKWorldJapan.id">
-    <title lang="id">NHK Newsline</title>
-  </programme>
-  <programme start="20261225051500 +0700" stop="20261225053000 +0700" channel="NHKWorldJapan.id">
-    <title lang="id">Biz Stream Special Edition</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="NHKWorldJapan.id">
     <title lang="id">Core Kyoto</title>
@@ -11549,8 +12728,80 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="NusantaraTVNTV.id">
     <title lang="id">NTV HEADLINES</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="OneSports.id">
-    <title lang="id">The Schedule Is Not Available</title>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NUSANTARA BERDENDANG</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230020000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">CELEBRITY FRESH</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV PRIME</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230040000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV TOPLINES</title>
+  </programme>
+  <programme start="20261230040000 +0700" stop="20261230050000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV SPORT</title>
+  </programme>
+  <programme start="20261230050000 +0700" stop="20261230060000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV CRIME</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230073000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV MORNING</title>
+  </programme>
+  <programme start="20261230073000 +0700" stop="20261230080000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">MORNING SPOTLIGHTS</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230090000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">CELEBRITY FRESH</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230093000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">PETUALANG NUSANTARA</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230103000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NUSANTARA ECONOMIC UPDATES</title>
+  </programme>
+  <programme start="20261230103000 +0700" stop="20261230110000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">MORNING SPOTLIGHTS</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230120000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV TODAY</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230123000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">ASTA CITA</title>
+  </programme>
+  <programme start="20261230123000 +0700" stop="20261230133000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">CELEBRITY FRESH</title>
+  </programme>
+  <programme start="20261230133000 +0700" stop="20261230140000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">PETUALANG NUSANTARA</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230153000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NUSANTARA BERDENDANG</title>
+  </programme>
+  <programme start="20261230153000 +0700" stop="20261230163000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV CRIME</title>
+  </programme>
+  <programme start="20261230163000 +0700" stop="20261230180000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV PRIME</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230190000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV TOPLINES</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230213000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">SUARA NUSANTARA</title>
+  </programme>
+  <programme start="20261230213000 +0700" stop="20261230223000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV SPORT</title>
+  </programme>
+  <programme start="20261230223000 +0700" stop="20261230233000 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV TONIGHT</title>
+  </programme>
+  <programme start="20261230233000 +0700" stop="20261230235950 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV HEADLINES</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="NusantaraTVNTV.id">
+    <title lang="id">NTV HEADLINES</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="OneSports.id">
     <title lang="id">The Schedule Is Not Available</title>
@@ -11924,7 +13175,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="OneSports.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="QuranTV.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="OneSports.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="OneSports.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="QuranTV.id">
@@ -12299,7 +13625,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="QuranTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="RodjaTV.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="QuranTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="QuranTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="RodjaTV.id">
@@ -12674,7 +14075,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="RodjaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="RTV.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="RodjaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="RodjaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="RTV.id">
@@ -13049,8 +14525,83 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="RTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="RussiaTodayRT.id">
-    <title lang="id">Headline News</title>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="RTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="RussiaTodayRT.id">
     <title lang="id">Documentary</title>
@@ -13460,9 +15011,6 @@
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="RussiaTodayRT.id">
     <title lang="id">Worlds Apart with Oksana Boyko</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="SunTV.id">
-    <title lang="id">The Schedule Is Not Available</title>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="SunTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
@@ -13835,7 +15383,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="SunTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="SunnaTV.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="SunTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="SunTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="SunnaTV.id">
@@ -14210,7 +15833,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="SunnaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="TBN.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="SunnaTV.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="SunnaTV.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="TBN.id">
@@ -14585,7 +16283,82 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="TBN.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="TRTWorld.id">
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="TBN.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="TBN.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="TRTWorld.id">
@@ -15278,8 +17051,143 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="TRTWorld.id">
     <title lang="id">NEWSHOUR</title>
   </programme>
-  <programme start="20261225050100 +0700" stop="20261225053000 +0700" channel="TV5MONDEASIE.id">
-    <title lang="id">MAGAZINE</title>
+  <programme start="20261230000000 +0700" stop="20261230003000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS - LONDON</title>
+  </programme>
+  <programme start="20261230003000 +0700" stop="20261230010000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEXTECH</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230011500 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS - LONDON</title>
+  </programme>
+  <programme start="20261230011500 +0700" stop="20261230013000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSFEED</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="TRTWorld.id">
+    <title lang="id">AFRICA MATTERS</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSHOUR - LONDON</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230033000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS - LONDON</title>
+  </programme>
+  <programme start="20261230033000 +0700" stop="20261230040000 +0700" channel="TRTWorld.id">
+    <title lang="id">BEYOND THE GAME</title>
+  </programme>
+  <programme start="20261230040000 +0700" stop="20261230043000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS - LONDON</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230050000 +0700" channel="TRTWorld.id">
+    <title lang="id">ROUNDTABLE</title>
+  </programme>
+  <programme start="20261230050000 +0700" stop="20261230053000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="TRTWorld.id">
+    <title lang="id">THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="TRTWorld.id">
+    <title lang="id">STRAIT TALK</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230073000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230073000 +0700" stop="20261230080000 +0700" channel="TRTWorld.id">
+    <title lang="id">INSIDE AMERICA</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230081500 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230081500 +0700" stop="20261230083000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSFEED</title>
+  </programme>
+  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEXUS</title>
+  </programme>
+  <programme start="20261230090000 +0700" stop="20261230093000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="TRTWorld.id">
+    <title lang="id">BEYOND THE GAME</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="TRTWorld.id">
+    <title lang="id">STORYTELLER</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230120000 +0700" channel="TRTWorld.id">
+    <title lang="id">STRAIT TALK</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230123000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230123000 +0700" stop="20261230130000 +0700" channel="TRTWorld.id">
+    <title lang="id">ROUNDTABLE</title>
+  </programme>
+  <programme start="20261230130000 +0700" stop="20261230133000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230133000 +0700" stop="20261230140000 +0700" channel="TRTWorld.id">
+    <title lang="id">BEYOND THE GAME</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230143000 +0700" channel="TRTWorld.id">
+    <title lang="id">BUSINESS NEWS</title>
+  </programme>
+  <programme start="20261230143000 +0700" stop="20261230150000 +0700" channel="TRTWorld.id">
+    <title lang="id">THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSHOUR</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230163000 +0700" channel="TRTWorld.id">
+    <title lang="id">JUST 2 DEGREES</title>
+  </programme>
+  <programme start="20261230163000 +0700" stop="20261230170000 +0700" channel="TRTWorld.id">
+    <title lang="id">ROUNDTABLE</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230173000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230173000 +0700" stop="20261230180000 +0700" channel="TRTWorld.id">
+    <title lang="id">BUSINESS NEWS</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="TRTWorld.id">
+    <title lang="id">ACROSS THE BALKANS</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230200000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSHOUR</title>
+  </programme>
+  <programme start="20261230200000 +0700" stop="20261230203000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230203000 +0700" stop="20261230210000 +0700" channel="TRTWorld.id">
+    <title lang="id">BEYOND THE GAME</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230213000 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWS</title>
+  </programme>
+  <programme start="20261230213000 +0700" stop="20261230220000 +0700" channel="TRTWorld.id">
+    <title lang="id">BEYOND BORDERS</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230223000 +0700" channel="TRTWorld.id">
+    <title lang="id">ROUNDTABLE</title>
+  </programme>
+  <programme start="20261230223000 +0700" stop="20261230230000 +0700" channel="TRTWorld.id">
+    <title lang="id">THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSHOUR</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="TRTWorld.id">
+    <title lang="id">NEWSHOUR</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="TV5MONDEASIE.id">
     <title lang="id">LE JOURNAL AFRIQUE</title>
@@ -15974,8 +17882,146 @@
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="TV5MONDEASIE.id">
     <title lang="id">MA PREMIÃˆRE VENTE DES VINS Ã€ BEAUNE</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="TVRI.id">
-    <title lang="id">The Schedule Is Not Available</title>
+  <programme start="20261230000000 +0700" stop="20261230001000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">MA PREMIÃˆRE VENTE DES VINS Ã€ BEAUNE</title>
+  </programme>
+  <programme start="20261230001000 +0700" stop="20261230020000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">MEURTRES Ã€ CONCARNEAU</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230022600 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">64' ACTU</title>
+  </programme>
+  <programme start="20261230022600 +0700" stop="20261230025000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">64' DÃ‰BAT</title>
+  </programme>
+  <programme start="20261230025000 +0700" stop="20261230030100 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">L'INVITÃ‰</title>
+  </programme>
+  <programme start="20261230030100 +0700" stop="20261230040000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LA GARDE SUISSE - L'HONNEUR EN ARMURE</title>
+  </programme>
+  <programme start="20261230040000 +0700" stop="20261230043000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LE JOURNAL DE LA RTBF</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230045300 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">UN SI GRAND SOLEIL</title>
+  </programme>
+  <programme start="20261230045300 +0700" stop="20261230050100 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">VESTIAIRES</title>
+  </programme>
+  <programme start="20261230050100 +0700" stop="20261230053000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">RASSEMBLANCE</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LE JOURNAL AFRIQUE</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">L'ACTU</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230065700 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LE JOURNAL DE LA RTS</title>
+  </programme>
+  <programme start="20261230065700 +0700" stop="20261230070000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">HIRO'A TUMU - PATRIMOINE</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230073000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LE JOURNAL DE FRANCE 2</title>
+  </programme>
+  <programme start="20261230073000 +0700" stop="20261230075700 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">64' ACTU</title>
+  </programme>
+  <programme start="20261230075700 +0700" stop="20261230082000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">64' DÃ‰BAT</title>
+  </programme>
+  <programme start="20261230082000 +0700" stop="20261230082900 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">L'INVITÃ‰</title>
+  </programme>
+  <programme start="20261230082900 +0700" stop="20261230093900 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">C DANS L'AIR</title>
+  </programme>
+  <programme start="20261230093900 +0700" stop="20261230100600 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">MAGAZINE</title>
+  </programme>
+  <programme start="20261230100600 +0700" stop="20261230103100 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">UN SI GRAND SOLEIL</title>
+  </programme>
+  <programme start="20261230103100 +0700" stop="20261230110000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LOUIS ET LA FAUNE URBAINE</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230112900 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">CLASSE DE CHEFS</title>
+  </programme>
+  <programme start="20261230112900 +0700" stop="20261230115800 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">RASSEMBLANCE</title>
+  </programme>
+  <programme start="20261230115800 +0700" stop="20261230122900 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">6H INFO</title>
+  </programme>
+  <programme start="20261230122900 +0700" stop="20261230124800 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">TÃ‰LÃ‰MATIN</title>
+  </programme>
+  <programme start="20261230124800 +0700" stop="20261230125000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">HIRO'A TUMU - PATRIMOINE</title>
+  </programme>
+  <programme start="20261230125000 +0700" stop="20261230131200 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">TÃ‰LÃ‰MATIN</title>
+  </programme>
+  <programme start="20261230131200 +0700" stop="20261230133000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">CHIC EN VF</title>
+  </programme>
+  <programme start="20261230133000 +0700" stop="20261230135800 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">CLASSE DE CHEFS</title>
+  </programme>
+  <programme start="20261230135800 +0700" stop="20261230143000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">SLAM</title>
+  </programme>
+  <programme start="20261230143000 +0700" stop="20261230150100 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LE TÃ‰LÃ‰JOURNAL DE RADIO-CANADA</title>
+  </programme>
+  <programme start="20261230150100 +0700" stop="20261230152900 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LOUIS ET LA FAUNE URBAINE</title>
+  </programme>
+  <programme start="20261230152900 +0700" stop="20261230160000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">MAGAZINE</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230160600 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">BESTIOLES EN QUESTIONS</title>
+  </programme>
+  <programme start="20261230160600 +0700" stop="20261230161700 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LES MINUS</title>
+  </programme>
+  <programme start="20261230161700 +0700" stop="20261230162300 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">DESSINE LES ANIMAUX AVEC KOUMI</title>
+  </programme>
+  <programme start="20261230162300 +0700" stop="20261230163600 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">GBASSMAN</title>
+  </programme>
+  <programme start="20261230163600 +0700" stop="20261230164800 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">PARTIE DE CAMPAGNE</title>
+  </programme>
+  <programme start="20261230164800 +0700" stop="20261230170100 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">PARTIE DE CAMPAGNE</title>
+  </programme>
+  <programme start="20261230170100 +0700" stop="20261230180000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">TOUT LE MONDE VEUT PRENDRE SA PLACE</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">UN SI GRAND SOLEIL</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230193000 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">DANS LES COULISSES</title>
+  </programme>
+  <programme start="20261230193000 +0700" stop="20261230200200 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">LE JOURNAL DE FRANCE 2</title>
+  </programme>
+  <programme start="20261230200200 +0700" stop="20261230215900 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">L'AMOUR CHEZ LES AUTRES</title>
+  </programme>
+  <programme start="20261230215900 +0700" stop="20261230235950 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">L'ANNEAU</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="TV5MONDEASIE.id">
+    <title lang="id">L'ANNEAU</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="TVRI.id">
     <title lang="id">The Schedule Is Not Available</title>
@@ -16193,9 +18239,6 @@
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="TVRI.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="TVRIWorld.id">
-    <title lang="id">The Schedule Is Not Available</title>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="TVRIWorld.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
@@ -16410,9 +18453,6 @@
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261227235950 +0700" stop="20261227235959 +0700" channel="TVRIWorld.id">
-    <title lang="id">The Schedule Is Not Available</title>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="WION.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="WION.id">
@@ -16785,6 +18825,84 @@
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
   <programme start="20261229235950 +0700" stop="20261229235959 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230010000 +0700" stop="20261230013000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230020000 +0700" stop="20261230030000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230030000 +0700" stop="20261230043000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230043000 +0700" stop="20261230053000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230093000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230093000 +0700" stop="20261230100000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230140000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230210000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261230235950 +0700" channel="WION.id">
+    <title lang="id">The Schedule Is Not Available</title>
+  </programme>
+  <programme start="20261230235950 +0700" stop="20261230235959 +0700" channel="WION.id">
     <title lang="id">The Schedule Is Not Available</title>
   </programme>
 </tv>
