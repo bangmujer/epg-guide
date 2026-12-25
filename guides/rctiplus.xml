@@ -17,18 +17,6 @@
     <display-name lang="id">RCTI</display-name>
     <icon src="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/RCTI.png"/>
   </channel>
-  <programme start="20261224230000 +0700" stop="20261224235900 +0700" channel="GTV.id">
-    <title lang="id">Yang Hilang Akan Kembali</title>
-  </programme>
-  <programme start="20261225010000 +0700" stop="20261225020000 +0700" channel="GTV.id">
-    <title lang="id">1001 Kisah</title>
-  </programme>
-  <programme start="20261225020000 +0700" stop="20261225040000 +0700" channel="GTV.id">
-    <title lang="id">Ragam Cerita</title>
-  </programme>
-  <programme start="20261225040000 +0700" stop="20261225050000 +0700" channel="GTV.id">
-    <title lang="id">Petualangan Fantasi</title>
-  </programme>
   <programme start="20261225050000 +0700" stop="20261225054500 +0700" channel="GTV.id">
     <title lang="id">Legenda Nusantara</title>
   </programme>
@@ -58,27 +46,6 @@
   </programme>
   <programme start="20261225230000 +0700" stop="20261226010000 +0700" channel="GTV.id">
     <title lang="id">Janji Seorang Ibu</title>
-  </programme>
-  <programme start="20261224233000 +0700" stop="20261224235900 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport</title>
-  </programme>
-  <programme start="20261225000100 +0700" stop="20261225003000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261225003000 +0700" stop="20261225011500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore</title>
-  </programme>
-  <programme start="20261225011500 +0700" stop="20261225020000 +0700" channel="iNews.id">
-    <title lang="id">iNews Room</title>
-  </programme>
-  <programme start="20261225020000 +0700" stop="20261225024500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261225024500 +0700" stop="20261225033000 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261225033000 +0700" stop="20261225041500 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
   </programme>
   <programme start="20261225041500 +0700" stop="20261225053000 +0700" channel="iNews.id">
     <title lang="id">iNews Pagi</title>
@@ -134,9 +101,6 @@
   <programme start="20261225230000 +0700" stop="20261226000100 +0700" channel="iNews.id">
     <title lang="id">iNews Files</title>
   </programme>
-  <programme start="20261224230000 +0700" stop="20261224235900 +0700" channel="MNCTV.id">
-    <title lang="id">Kartu Keluarga</title>
-  </programme>
   <programme start="20261225000100 +0700" stop="20261225060000 +0700" channel="MNCTV.id">
     <title lang="id">Suparman Reborn 2</title>
   </programme>
@@ -175,15 +139,6 @@
   </programme>
   <programme start="20261225230000 +0700" stop="20261226010000 +0700" channel="MNCTV.id">
     <title lang="id">Christmas Celebration 2026</title>
-  </programme>
-  <programme start="20261224230000 +0700" stop="20261224235900 +0700" channel="RCTI.id">
-    <title lang="id">Christmas Celebration 2026</title>
-  </programme>
-  <programme start="20261225010000 +0700" stop="20261225020000 +0700" channel="RCTI.id">
-    <title lang="id">Jangan Bercerai Bunda</title>
-  </programme>
-  <programme start="20261225020000 +0700" stop="20261225030000 +0700" channel="RCTI.id">
-    <title lang="id">Roman Picisan</title>
   </programme>
   <programme start="20261225030000 +0700" stop="20261225051500 +0700" channel="RCTI.id">
     <title lang="id">Misa Natal Vatikan</title>

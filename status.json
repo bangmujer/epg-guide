@@ -1,48 +1,49 @@
 {
-  "generated_at": "2026-12-25T05:56:45+07:00",
+  "generated_at": "2026-12-25T11:05:55+07:00",
   "timezone": "Asia/Jakarta",
-  "days_requested": 3,
+  "days_requested": 5,
   "merged": {
-    "channels": 193,
-    "programmes": 15323,
-    "horizon_until": "2026-12-28T04:00:00+07:00"
+    "channels": 192,
+    "programmes": 20971,
+    "horizon_until": "2026-12-30T09:00:00+07:00"
   },
   "sources": {
     "vidio": {
       "ok": true,
       "channels": 23,
-      "programmes": 2094,
-      "seconds": 9.2
+      "programmes": 2931,
+      "seconds": 10.6
     },
     "visionplus": {
       "ok": true,
       "channels": 103,
-      "programmes": 9191,
-      "seconds": 8.8
+      "programmes": 14341,
+      "seconds": 11.3
     },
     "rctiplus": {
       "ok": true,
       "channels": 4,
-      "programmes": 67,
-      "seconds": 1.8
+      "programmes": 52,
+      "seconds": 8.3
     },
     "cubmu": {
-      "ok": true,
-      "channels": 17,
-      "programmes": 1130,
-      "seconds": 24.7
+      "ok": false,
+      "channels": 0,
+      "programmes": 0,
+      "error": "RuntimeError: cubmu: halaman publik tidak bisa diambil (HTTP Error 403: Forbidden); kemungkinan diblokir WAF BytePlus dari IP ini",
+      "seconds": 5.1
     },
     "maxstream": {
       "ok": true,
       "channels": 89,
-      "programmes": 4154,
-      "seconds": 36.4
+      "programmes": 3545,
+      "seconds": 37.1
     },
     "dens": {
       "ok": true,
       "channels": 43,
-      "programmes": 4212,
-      "seconds": 60.0
+      "programmes": 5538,
+      "seconds": 114.7
     }
   }
 }
