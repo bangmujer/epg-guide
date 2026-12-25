@@ -79,9 +79,9 @@
   {
     "id": "ANTV.id",
     "name": "ANTV",
-    "source": "visionplus",
+    "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/820/513820-LOGO-l.png",
-    "programmes": 60
+    "programmes": 62
   },
   {
     "id": "Arirang.id",
@@ -170,9 +170,9 @@
   {
     "id": "BioskopIndonesia.id",
     "name": "Bioskop Indonesia",
-    "source": "maxstream",
+    "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_urq0w0mp/carousel_xxxhdpi.webp",
-    "programmes": 18
+    "programmes": 77
   },
   {
     "id": "Bloomberg.id",
@@ -303,16 +303,16 @@
   {
     "id": "CNBCIndonesia.id",
     "name": "CNBC Indonesia",
-    "source": "maxstream",
+    "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_do3tuwa9/carousel_xxxhdpi.webp",
-    "programmes": 57
+    "programmes": 151
   },
   {
     "id": "CNNIndonesia.id",
     "name": "CNN Indonesia",
-    "source": "maxstream",
+    "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_cavdcfwq/carousel_xxxhdpi.webp",
-    "programmes": 39
+    "programmes": 134
   },
   {
     "id": "CNNInternational.id",
@@ -429,16 +429,16 @@
   {
     "id": "DuniaAnak.id",
     "name": "Dunia Anak",
-    "source": "maxstream",
+    "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_3wiy77wh/carousel_xxxhdpi.webp",
-    "programmes": 37
+    "programmes": 177
   },
   {
     "id": "DuniaLain.id",
     "name": "Dunia Lain",
-    "source": "maxstream",
+    "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_s5oc8paq/carousel_xxxhdpi.webp",
-    "programmes": 38
+    "programmes": 183
   },
   {
     "id": "DW.id",
@@ -625,9 +625,9 @@
   {
     "id": "Indosiar.id",
     "name": "Indosiar",
-    "source": "visionplus",
+    "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/068/569068-LOGO-l.png",
-    "programmes": 69
+    "programmes": 72
   },
   {
     "id": "iNews.id",
@@ -663,6 +663,13 @@
     "source": "dens",
     "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796786247_tvchannels_v1.jpg",
     "programmes": 125
+  },
+  {
+    "id": "KPlus.id",
+    "name": "K+",
+    "source": "cubmu",
+    "logo": "",
+    "programmes": 89
   },
   {
     "id": "KidsTV.id",
@@ -835,9 +842,9 @@
   {
     "id": "MusikIndonesia.id",
     "name": "Musik Indonesia",
-    "source": "maxstream",
+    "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_qe3k01sq/carousel_xxxhdpi.webp",
-    "programmes": 29
+    "programmes": 130
   },
   {
     "id": "MuslimTV.id",
@@ -982,9 +989,9 @@
   {
     "id": "RCTI.id",
     "name": "RCTI",
-    "source": "visionplus",
+    "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/720/507720-LOGO-l.png",
-    "programmes": 65
+    "programmes": 76
   },
   {
     "id": "RCTIWorld.id",
@@ -1031,9 +1038,9 @@
   {
     "id": "SCTV.id",
     "name": "SCTV",
-    "source": "visionplus",
+    "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/064/569064-LOGO-l.png",
-    "programmes": 81
+    "programmes": 82
   },
   {
     "id": "ShenzhenTV.id",
@@ -1171,9 +1178,9 @@
   {
     "id": "TransTV.id",
     "name": "Trans TV",
-    "source": "visionplus",
+    "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/209/514209-LOGO-l.png",
-    "programmes": 82
+    "programmes": 90
   },
   {
     "id": "TRTWorld.id",
