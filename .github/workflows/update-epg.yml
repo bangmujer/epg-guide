@@ -1,0 +1,57 @@
+name: Update EPG
+
+on:
+  schedule:
+    # 00:30 WIB (UTC+7), 1x sehari, horizon 5 hari (RCTI+ & MAXstream refresh harian)
+    - cron: "30 17 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Horizon jadwal (hari)"
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-epg
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repo guide
+        uses: actions/checkout@v4
+
+      - name: Checkout source grabber (private)
+        uses: actions/checkout@v4
+        with:
+          repository: bangmujer/epg
+          token: ${{ secrets.EPG_SOURCE_TOKEN }}
+          path: .epg-source
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Grab EPG
+        env:
+          DAYS: ${{ inputs.days || '5' }}
+          CUBMU_ACCESS_TOKEN: ${{ secrets.CUBMU_ACCESS_TOKEN }}
+        run: python3 .epg-source/grab_epg.py --days "$DAYS" --out .
+
+      - name: Commit guide
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide.xml guide.xml.gz guides channels.json status.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan guide."
+            exit 0
+          fi
+          git commit -m "chore: update EPG $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M WIB')"
+          git push
