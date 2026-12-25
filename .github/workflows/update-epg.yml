@@ -2,14 +2,14 @@ name: Update EPG
 
 on:
   schedule:
-    # 00:30 WIB (UTC+7), 1x sehari, horizon 5 hari (RCTI+ & MAXstream refresh harian)
+    # 00:30 WIB (UTC+7), 1x sehari, horizon 7 hari (RCTI+ & MAXstream refresh harian)
     - cron: "30 17 * * *"
   workflow_dispatch:
     inputs:
       days:
         description: "Horizon jadwal (hari)"
         required: false
-        default: "5"
+        default: "7"
 
 permissions:
   contents: write
@@ -40,7 +40,7 @@ jobs:
 
       - name: Grab EPG
         env:
-          DAYS: ${{ inputs.days || '5' }}
+          DAYS: ${{ inputs.days || '7' }}
           CUBMU_ACCESS_TOKEN: ${{ secrets.CUBMU_ACCESS_TOKEN }}
         run: python3 .epg-source/grab_epg.py --days "$DAYS" --out .
 
