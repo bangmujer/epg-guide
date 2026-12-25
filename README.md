@@ -21,7 +21,7 @@ EPG Indonesia adalah guide jadwal acara (Electronic Program Guide) format
 XMLTV untuk channel TV Indonesia dan internasional yang tayang di layanan
 streaming Indonesia. Jadwalnya diambil otomatis dari API publik tiap
 layanan, digabung jadi satu guide, dan diperbarui **1x sehari**
-(00:30 WIB), horizon 5 hari ke depan oleh GitHub Actions — tanpa akun, tanpa server
+(00:30 WIB), horizon 7 hari ke depan oleh GitHub Actions — tanpa akun, tanpa server
 sendiri, tinggal tempel link-nya ke pemutar IPTV.
 
 Semua jam dalam zona **Asia/Jakarta (WIB, +0700)**. Repo ini hanya berisi
@@ -33,7 +33,7 @@ tidak ada stream, playlist, atau konten video.
 ### Guide Gabungan
 
 - Satu file `guide.xml` (+ versi gzip `guide.xml.gz`) berisi ratusan
-  channel dari semua sumber, horizon sampai 5 hari ke depan
+  channel dari semua sumber, horizon sampai 7 hari ke depan
 - Channel yang sama dari beberapa sumber tidak dobel: yang dipakai
   jadwal dengan skor kualitas tertinggi (total durasi acara asli),
   jadi jadwal pengisi 5-menitan berjudul nama channel tidak mengalahkan
@@ -62,7 +62,7 @@ tidak ada stream, playlist, atau konten video.
 
 ### Otomatisasi
 
-- GitHub Actions menjalankan grabber tiap 00:30 WIB (1x sehari, horizon 5 hari), plus bisa
+- GitHub Actions menjalankan grabber tiap 00:30 WIB (1x sehari, horizon 7 hari), plus bisa
   dijalankan manual dari tab Actions (input `days` untuk horizon)
 - Satu sumber gagal/down tidak menggagalkan guide: sumber lain tetap
   diterbitkan dan kegagalannya tercatat di `status.json`
@@ -75,12 +75,12 @@ tidak ada stream, playlist, atau konten video.
 
 | Sumber | Cara ambil | Horizon |
 |---|---|---|
-| [Vidio](https://www.vidio.com/schedule/tv) | API jadwal livestreaming (kunci tamu publik web) | 5 hari |
-| [Vision+](https://www.visionplus.id/channel) | API jadwal channel | 5 hari |
+| [Vidio](https://www.vidio.com/schedule/tv) | API jadwal livestreaming (kunci tamu publik web) | 7 hari |
+| [Vision+](https://www.visionplus.id/channel) | API jadwal channel | 7 hari |
 | [RCTI+](https://www.rctiplus.com) | Jadwal tertanam di halaman Live TV (RCTI, MNCTV, GTV, iNews) | hari ini* |
-| [CubMu](https://www.cubmu.com/live-tv) | API EPG Transvision, token tamu otomatis seperti webnya | 5 hari† |
+| [CubMu](https://www.cubmu.com/live-tv) | API EPG Transvision, token tamu otomatis seperti webnya | 7 hari† |
 | [MAXstream](https://maxstream.tv) | API jadwal channel | hari ini* |
-| [Dens.TV](https://www.dens.tv) | API EPG per tanggal | 5 hari |
+| [Dens.TV](https://www.dens.tv) | API EPG per tanggal | 7 hari |
 | [MNC Vision](https://www.mncvision.id/schedule) | Tabel jadwal publik | hari ini, opsional‡ |
 
 \* Web/API-nya memang hanya menyediakan jadwal sampai hari ini; untuk
@@ -144,7 +144,7 @@ EPG eksternal, misalnya:
 
 | Waktu (WIB) | Isi |
 |---|---|
-| 00:30 | Guide 5 hari ke depan dari semua sumber |
+| 00:30 | Guide 7 hari ke depan dari semua sumber |
 
 Hasil tiap run bisa dicek di [`status.json`](status.json): waktu
 pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
@@ -166,7 +166,7 @@ pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
 
 - [`status.json`](status.json) — status pengambilan terakhir per sumber
 - [`channels.json`](channels.json) — daftar channel + `tvg-id` guide gabungan
-- Guide diperbarui otomatis 1x sehari (00:30 WIB), horizon 5 hari dari repo
+- Guide diperbarui otomatis 1x sehari (00:30 WIB), horizon 7 hari dari repo
   source terpisah yang tidak dipublikasikan; repo ini hanya berisi
   hasil EPG-nya
 
