@@ -2,14 +2,19 @@ name: Update EPG
 
 on:
   schedule:
-    # 00:30 WIB (UTC+7), 1x sehari, horizon 6 hari (RCTI+ & MAXstream refresh harian)
+    # 00:30 WIB (UTC+7) tiap hari. Grab penuh (semua sumber, horizon 6 hari)
+    # hanya tiap 5 hari; hari lainnya refresh RCTI+ & MAXstream saja.
     - cron: "30 17 * * *"
   workflow_dispatch:
     inputs:
       days:
-        description: "Horizon jadwal (hari)"
+        description: "Horizon jadwal grab penuh (hari)"
         required: false
         default: "6"
+      mode:
+        description: "auto / full / refresh"
+        required: false
+        default: "auto"
 
 permissions:
   contents: write
@@ -41,8 +46,23 @@ jobs:
       - name: Grab EPG
         env:
           DAYS: ${{ inputs.days || '6' }}
+          MODE_INPUT: ${{ inputs.mode || 'auto' }}
           CUBMU_ACCESS_TOKEN: ${{ secrets.CUBMU_ACCESS_TOKEN }}
-        run: python3 .epg-source/grab_epg.py --days "$DAYS" --out .
+        run: |
+          mode="$MODE_INPUT"
+          if [ "$mode" = "auto" ]; then
+            if [ $(( $(date -u +%s) / 86400 % 5 )) -eq 0 ]; then
+              mode="full"
+            else
+              mode="refresh"
+            fi
+          fi
+          echo "Mode: $mode"
+          if [ "$mode" = "full" ]; then
+            python3 .epg-source/grab_epg.py --days "$DAYS" --out .
+          else
+            python3 .epg-source/grab_epg.py --refresh --sources rctiplus,maxstream --out .
+          fi
 
       - name: Commit guide
         run: |
