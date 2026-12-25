@@ -17,154 +17,202 @@
     <display-name lang="id">RCTI</display-name>
     <icon src="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/RCTI.png"/>
   </channel>
-  <programme start="20261225050000 +0700" stop="20261225054500 +0700" channel="GTV.id">
-    <title lang="id">Legenda Nusantara</title>
-  </programme>
-  <programme start="20261225054500 +0700" stop="20261225074500 +0700" channel="GTV.id">
-    <title lang="id">Kiko</title>
-  </programme>
-  <programme start="20261225074500 +0700" stop="20261225120000 +0700" channel="GTV.id">
-    <title lang="id">Pada Zaman Dahulu</title>
-  </programme>
-  <programme start="20261225120000 +0700" stop="20261225170000 +0700" channel="GTV.id">
-    <title lang="id">Kiko</title>
-  </programme>
-  <programme start="20261225170000 +0700" stop="20261225183000 +0700" channel="GTV.id">
-    <title lang="id">Pada Zaman Dahulu</title>
-  </programme>
-  <programme start="20261225183000 +0700" stop="20261225191500 +0700" channel="GTV.id">
-    <title lang="id">Kiko</title>
-  </programme>
-  <programme start="20261225191500 +0700" stop="20261225203000 +0700" channel="GTV.id">
-    <title lang="id">Pada Zaman Dahulu</title>
-  </programme>
-  <programme start="20261225203000 +0700" stop="20261225220000 +0700" channel="GTV.id">
-    <title lang="id">Snow Monster</title>
-  </programme>
-  <programme start="20261225220000 +0700" stop="20261225230000 +0700" channel="GTV.id">
-    <title lang="id">Legenda Nusantara</title>
-  </programme>
   <programme start="20261225230000 +0700" stop="20261226010000 +0700" channel="GTV.id">
     <title lang="id">Janji Seorang Ibu</title>
   </programme>
-  <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="iNews.id">
-    <title lang="id">Indonesia Raya</title>
+  <programme start="20261226010000 +0700" stop="20261226020000 +0700" channel="GTV.id">
+    <title lang="id">1001 Kisah</title>
   </programme>
-  <programme start="20261225060000 +0700" stop="20261225063000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport Pagi</title>
+  <programme start="20261226020000 +0700" stop="20261226040000 +0700" channel="GTV.id">
+    <title lang="id">Ragam Cerita</title>
   </programme>
-  <programme start="20261225063000 +0700" stop="20261225071500 +0700" channel="iNews.id">
-    <title lang="id">iNews Update</title>
+  <programme start="20261226040000 +0700" stop="20261226050000 +0700" channel="GTV.id">
+    <title lang="id">Petualangan Fantasi</title>
   </programme>
-  <programme start="20261225071500 +0700" stop="20261225081500 +0700" channel="iNews.id">
-    <title lang="id">iNews Room Pagi</title>
+  <programme start="20261226050000 +0700" stop="20261226054500 +0700" channel="GTV.id">
+    <title lang="id">Cerita Pagi : Blippi dan Gelembung Salju Natal</title>
   </programme>
-  <programme start="20261225081500 +0700" stop="20261225090000 +0700" channel="iNews.id">
-    <title lang="id">Lapor Polisi</title>
+  <programme start="20261226054500 +0700" stop="20261226063000 +0700" channel="GTV.id">
+    <title lang="id">Cocomelon dan Lonceng Natal</title>
   </programme>
-  <programme start="20261225090000 +0700" stop="20261225100000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
+  <programme start="20261226063000 +0700" stop="20261226073000 +0700" channel="GTV.id">
+    <title lang="id">Bernard Bear</title>
   </programme>
-  <programme start="20261225100000 +0700" stop="20261225110000 +0700" channel="iNews.id">
-    <title lang="id">iNews Today</title>
+  <programme start="20261226073000 +0700" stop="20261226104500 +0700" channel="GTV.id">
+    <title lang="id">Pada Zaman Dahulu</title>
   </programme>
-  <programme start="20261225110000 +0700" stop="20261225130000 +0700" channel="iNews.id">
-    <title lang="id">iNews Siang</title>
+  <programme start="20261226104500 +0700" stop="20261226170000 +0700" channel="GTV.id">
+    <title lang="id">Kiko</title>
   </programme>
-  <programme start="20261225130000 +0700" stop="20261225133000 +0700" channel="iNews.id">
-    <title lang="id">Pemimpin Rakyat</title>
+  <programme start="20261226170000 +0700" stop="20261226183000 +0700" channel="GTV.id">
+    <title lang="id">Pada Zaman Dahulu</title>
   </programme>
-  <programme start="20261225133000 +0700" stop="20261225144500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
+  <programme start="20261226183000 +0700" stop="20261226191500 +0700" channel="GTV.id">
+    <title lang="id">Kiko</title>
   </programme>
-  <programme start="20261225144500 +0700" stop="20261225161500 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
+  <programme start="20261226191500 +0700" stop="20261226203000 +0700" channel="GTV.id">
+    <title lang="id">Pada Zaman Dahulu</title>
   </programme>
-  <programme start="20261225161500 +0700" stop="20261225190000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore</title>
+  <programme start="20261226203000 +0700" stop="20261226223000 +0700" channel="GTV.id">
+    <title lang="id">Mad Spider Sea</title>
   </programme>
-  <programme start="20261225190000 +0700" stop="20261225203000 +0700" channel="iNews.id">
-    <title lang="id">iNews Room</title>
+  <programme start="20261226223000 +0700" stop="20261226230000 +0700" channel="GTV.id">
+    <title lang="id">Untold Story Experiment</title>
   </programme>
-  <programme start="20261225203000 +0700" stop="20261225220000 +0700" channel="iNews.id">
-    <title lang="id">iNews Prime</title>
-  </programme>
-  <programme start="20261225220000 +0700" stop="20261225221500 +0700" channel="iNews.id">
-    <title lang="id">Breaking Goals</title>
-  </programme>
-  <programme start="20261225221500 +0700" stop="20261225230000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
+  <programme start="20261226230000 +0700" stop="20261227010000 +0700" channel="GTV.id">
+    <title lang="id">Konser Natal MNC Group</title>
   </programme>
   <programme start="20261225230000 +0700" stop="20261226000100 +0700" channel="iNews.id">
     <title lang="id">iNews Files</title>
   </programme>
-  <programme start="20261225000100 +0700" stop="20261225060000 +0700" channel="MNCTV.id">
-    <title lang="id">Suparman Reborn 2</title>
+  <programme start="20261226000100 +0700" stop="20261226003000 +0700" channel="iNews.id">
+    <title lang="id">iNews Sport</title>
   </programme>
-  <programme start="20261225060000 +0700" stop="20261225061500 +0700" channel="MNCTV.id">
-    <title lang="id">Selamat Pagi Cocomelon &amp; Kawan-Kawan</title>
+  <programme start="20261226003000 +0700" stop="20261226011500 +0700" channel="iNews.id">
+    <title lang="id">iNews Sore</title>
   </programme>
-  <programme start="20261225061500 +0700" stop="20261225064500 +0700" channel="MNCTV.id">
-    <title lang="id">Selamat Pagi Upin &amp; Ipin</title>
+  <programme start="20261226011500 +0700" stop="20261226020000 +0700" channel="iNews.id">
+    <title lang="id">iNews Room</title>
   </programme>
-  <programme start="20261225064500 +0700" stop="20261225074500 +0700" channel="MNCTV.id">
-    <title lang="id">Pada Zaman Dahulu</title>
+  <programme start="20261226020000 +0700" stop="20261226024500 +0700" channel="iNews.id">
+    <title lang="id">Breaking News</title>
   </programme>
-  <programme start="20261225074500 +0700" stop="20261225103000 +0700" channel="MNCTV.id">
-    <title lang="id">Sahabat Selamanya Upin &amp; Ipin</title>
+  <programme start="20261226024500 +0700" stop="20261226033000 +0700" channel="iNews.id">
+    <title lang="id">Special Report</title>
   </programme>
-  <programme start="20261225103000 +0700" stop="20261225121500 +0700" channel="MNCTV.id">
-    <title lang="id">Kiko</title>
+  <programme start="20261226033000 +0700" stop="20261226041500 +0700" channel="iNews.id">
+    <title lang="id">Realita</title>
   </programme>
-  <programme start="20261225121500 +0700" stop="20261225160000 +0700" channel="MNCTV.id">
-    <title lang="id">Petualangan Upin &amp; Ipin</title>
+  <programme start="20261226041500 +0700" stop="20261226060000 +0700" channel="iNews.id">
+    <title lang="id">iNews Pagi</title>
   </programme>
-  <programme start="20261225160000 +0700" stop="20261225173000 +0700" channel="MNCTV.id">
-    <title lang="id">Petualangan Upin &amp; Ipin</title>
+  <programme start="20261226060000 +0700" stop="20261226061000 +0700" channel="iNews.id">
+    <title lang="id">Indonesia Raya</title>
   </programme>
-  <programme start="20261225173000 +0700" stop="20261225183000 +0700" channel="MNCTV.id">
-    <title lang="id">Entong</title>
+  <programme start="20261226061000 +0700" stop="20261226063000 +0700" channel="iNews.id">
+    <title lang="id">iNews Sport</title>
   </programme>
-  <programme start="20261225183000 +0700" stop="20261225193000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin Bermula</title>
+  <programme start="20261226063000 +0700" stop="20261226070000 +0700" channel="iNews.id">
+    <title lang="id">iNews Update</title>
   </programme>
-  <programme start="20261225193000 +0700" stop="20261225210000 +0700" channel="MNCTV.id">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
+  <programme start="20261226070000 +0700" stop="20261226073000 +0700" channel="iNews.id">
+    <title lang="id">Special Report</title>
   </programme>
-  <programme start="20261225210000 +0700" stop="20261225230000 +0700" channel="MNCTV.id">
-    <title lang="id">Liga DMD Panggung Rezeki 2</title>
+  <programme start="20261226073000 +0700" stop="20261226081500 +0700" channel="iNews.id">
+    <title lang="id">Breaking News</title>
+  </programme>
+  <programme start="20261226081500 +0700" stop="20261226090000 +0700" channel="iNews.id">
+    <title lang="id">Realita</title>
+  </programme>
+  <programme start="20261226090000 +0700" stop="20261226100000 +0700" channel="iNews.id">
+    <title lang="id">iNews Files</title>
+  </programme>
+  <programme start="20261226100000 +0700" stop="20261226121500 +0700" channel="iNews.id">
+    <title lang="id">iNews Siang</title>
+  </programme>
+  <programme start="20261226121500 +0700" stop="20261226123000 +0700" channel="iNews.id">
+    <title lang="id">Cahaya Hati The Series</title>
+  </programme>
+  <programme start="20261226123000 +0700" stop="20261226140000 +0700" channel="iNews.id">
+    <title lang="id">Cahaya Hati Indonesia</title>
+  </programme>
+  <programme start="20261226140000 +0700" stop="20261226151500 +0700" channel="iNews.id">
+    <title lang="id">Breaking News</title>
+  </programme>
+  <programme start="20261226151500 +0700" stop="20261226164500 +0700" channel="iNews.id">
+    <title lang="id">Realita</title>
+  </programme>
+  <programme start="20261226164500 +0700" stop="20261226190000 +0700" channel="iNews.id">
+    <title lang="id">iNews Sore</title>
+  </programme>
+  <programme start="20261226190000 +0700" stop="20261226203000 +0700" channel="iNews.id">
+    <title lang="id">iNews Room Weekend</title>
+  </programme>
+  <programme start="20261226203000 +0700" stop="20261226213000 +0700" channel="iNews.id">
+    <title lang="id">Breaking News</title>
+  </programme>
+  <programme start="20261226213000 +0700" stop="20261227004500 +0700" channel="iNews.id">
+    <title lang="id">Rakyat Bersuara</title>
   </programme>
   <programme start="20261225230000 +0700" stop="20261226010000 +0700" channel="MNCTV.id">
     <title lang="id">Christmas Celebration 2026</title>
   </programme>
-  <programme start="20261225051500 +0700" stop="20261225054500 +0700" channel="RCTI.id">
-    <title lang="id">Seputar iNews</title>
+  <programme start="20261226010000 +0700" stop="20261226060000 +0700" channel="MNCTV.id">
+    <title lang="id">Suparman Reborn 2</title>
   </programme>
-  <programme start="20261225054500 +0700" stop="20261225090000 +0700" channel="RCTI.id">
-    <title lang="id">Preman Pensiun Deui</title>
+  <programme start="20261226060000 +0700" stop="20261226063000 +0700" channel="MNCTV.id">
+    <title lang="id">Zak Storm</title>
   </programme>
-  <programme start="20261225090000 +0700" stop="20261225101500 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Janji Selamanya</title>
+  <programme start="20261226063000 +0700" stop="20261226080000 +0700" channel="MNCTV.id">
+    <title lang="id">Kiko</title>
   </programme>
-  <programme start="20261225101500 +0700" stop="20261225104500 +0700" channel="RCTI.id">
-    <title lang="id">Go Spot Eksklusif</title>
+  <programme start="20261226080000 +0700" stop="20261226103000 +0700" channel="MNCTV.id">
+    <title lang="id">Sahabat Selamanya Upin &amp; Ipin</title>
   </programme>
-  <programme start="20261225104500 +0700" stop="20261225120000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Janji Selamanya</title>
+  <programme start="20261226103000 +0700" stop="20261226133000 +0700" channel="MNCTV.id">
+    <title lang="id">Petualangan Upin &amp; Ipin</title>
   </programme>
-  <programme start="20261225120000 +0700" stop="20261225173000 +0700" channel="RCTI.id">
-    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
+  <programme start="20261226133000 +0700" stop="20261226150000 +0700" channel="MNCTV.id">
+    <title lang="id">Harimau Putih Terikat Cinta</title>
   </programme>
-  <programme start="20261225173000 +0700" stop="20261225190000 +0700" channel="RCTI.id">
-    <title lang="id">Tertulis Untuk Kita</title>
+  <programme start="20261226150000 +0700" stop="20261226173000 +0700" channel="MNCTV.id">
+    <title lang="id">Petualangan Upin &amp; Ipin</title>
   </programme>
-  <programme start="20261225190000 +0700" stop="20261225203000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Janji</title>
+  <programme start="20261226173000 +0700" stop="20261226183000 +0700" channel="MNCTV.id">
+    <title lang="id">Entong</title>
   </programme>
-  <programme start="20261225203000 +0700" stop="20261225220000 +0700" channel="RCTI.id">
-    <title lang="id">Terbaik Itu Kamu</title>
+  <programme start="20261226183000 +0700" stop="20261226193000 +0700" channel="MNCTV.id">
+    <title lang="id">Upin &amp; Ipin Bermula</title>
+  </programme>
+  <programme start="20261226193000 +0700" stop="20261226210000 +0700" channel="MNCTV.id">
+    <title lang="id">Harimau Putih Terikat Cinta</title>
+  </programme>
+  <programme start="20261226210000 +0700" stop="20261226230000 +0700" channel="MNCTV.id">
+    <title lang="id">Liga DMD Panggung Rezeki 2</title>
+  </programme>
+  <programme start="20261226230000 +0700" stop="20261227030000 +0700" channel="MNCTV.id">
+    <title lang="id">Suparman Reborn 2</title>
   </programme>
   <programme start="20261225220000 +0700" stop="20261226000100 +0700" channel="RCTI.id">
     <title lang="id">Ketika Berhenti Disini</title>
+  </programme>
+  <programme start="20261226000100 +0700" stop="20261226020000 +0700" channel="RCTI.id">
+    <title lang="id">Jangan Bercerai Bunda</title>
+  </programme>
+  <programme start="20261226020000 +0700" stop="20261226040000 +0700" channel="RCTI.id">
+    <title lang="id">Roman Picisan</title>
+  </programme>
+  <programme start="20261226040000 +0700" stop="20261226054500 +0700" channel="RCTI.id">
+    <title lang="id">Roman Picisan</title>
+  </programme>
+  <programme start="20261226054500 +0700" stop="20261226080000 +0700" channel="RCTI.id">
+    <title lang="id">Semangat Pagi Upin &amp; Ipin</title>
+  </programme>
+  <programme start="20261226080000 +0700" stop="20261226090000 +0700" channel="RCTI.id">
+    <title lang="id">Entong</title>
+  </programme>
+  <programme start="20261226090000 +0700" stop="20261226104500 +0700" channel="RCTI.id">
+    <title lang="id">Zanna : Whisper of Volcano Isle</title>
+  </programme>
+  <programme start="20261226104500 +0700" stop="20261226120000 +0700" channel="RCTI.id">
+    <title lang="id">Terikat Janji Selamanya</title>
+  </programme>
+  <programme start="20261226120000 +0700" stop="20261226173000 +0700" channel="RCTI.id">
+    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
+  </programme>
+  <programme start="20261226173000 +0700" stop="20261226190000 +0700" channel="RCTI.id">
+    <title lang="id">Tertulis Untuk Kita</title>
+  </programme>
+  <programme start="20261226190000 +0700" stop="20261226203000 +0700" channel="RCTI.id">
+    <title lang="id">Terikat Janji</title>
+  </programme>
+  <programme start="20261226203000 +0700" stop="20261226220000 +0700" channel="RCTI.id">
+    <title lang="id">Terbaik Itu Kamu</title>
+  </programme>
+  <programme start="20261226220000 +0700" stop="20261226230000 +0700" channel="RCTI.id">
+    <title lang="id">Microdrama+ : The Devil Behind The Mask</title>
+  </programme>
+  <programme start="20261226230000 +0700" stop="20261227000100 +0700" channel="RCTI.id">
+    <title lang="id">Layar Drama RCTI : Tiger &amp; Crane</title>
   </programme>
 </tv>

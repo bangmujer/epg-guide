@@ -1,49 +1,25 @@
 {
-  "generated_at": "2026-12-25T11:44:18+07:00",
+  "generated_at": "2026-12-26T05:01:47+07:00",
   "timezone": "Asia/Jakarta",
   "days_requested": 6,
-  "mode": "full",
+  "mode": "refresh",
   "merged": {
     "channels": 193,
-    "programmes": 25047,
+    "programmes": 22495,
     "horizon_until": "2026-12-31T09:00:00+07:00"
   },
   "sources": {
-    "vidio": {
-      "ok": true,
-      "channels": 23,
-      "programmes": 3397,
-      "seconds": 21.7
-    },
-    "visionplus": {
-      "ok": true,
-      "channels": 103,
-      "programmes": 16783,
-      "seconds": 13.5
-    },
     "rctiplus": {
       "ok": true,
       "channels": 4,
-      "programmes": 50,
-      "seconds": 2.4
-    },
-    "cubmu": {
-      "ok": true,
-      "channels": 17,
-      "programmes": 2120,
-      "seconds": 47.0
+      "programmes": 66,
+      "seconds": 2.7
     },
     "maxstream": {
       "ok": true,
       "channels": 89,
-      "programmes": 3481,
-      "seconds": 36.3
-    },
-    "dens": {
-      "ok": true,
-      "channels": 43,
-      "programmes": 6244,
-      "seconds": 170.6
+      "programmes": 4208,
+      "seconds": 36.6
     }
   }
 }
