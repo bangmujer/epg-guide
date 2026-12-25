@@ -12,7 +12,7 @@
   <a href="#cara-pakai"><img src="https://img.shields.io/badge/format-XMLTV-blue" alt="Format XMLTV"></a>
   <a href="#sumber"><img src="https://img.shields.io/badge/sumber-6_layanan-green" alt="6 sumber"></a>
   <a href="#fitur-utama"><img src="https://img.shields.io/badge/channel-200%2B-orange" alt="200+ channel"></a>
-  <a href="#jadwal-update"><img src="https://img.shields.io/badge/update-1x_sehari-brightgreen" alt="Update 1x sehari"></a>
+  <a href="#jadwal-update"><img src="https://img.shields.io/badge/update-tiap_5_hari_+_refresh_harian-brightgreen" alt="Update tiap 5 hari + refresh harian"></a>
   <a href="#fitur-utama"><img src="https://img.shields.io/badge/logo-otomatis-purple" alt="Logo otomatis"></a>
   <a href="#cara-pakai"><img src="https://img.shields.io/badge/zona_waktu-Asia%2FJakarta_(WIB)-red" alt="Zona waktu Asia/Jakarta"></a>
 </p>
@@ -20,8 +20,10 @@
 EPG Indonesia adalah guide jadwal acara (Electronic Program Guide) format
 XMLTV untuk channel TV Indonesia dan internasional yang tayang di layanan
 streaming Indonesia. Jadwalnya diambil otomatis dari API publik tiap
-layanan, digabung jadi satu guide, dan diperbarui **1x sehari**
-(00:30 WIB), horizon 6 hari ke depan oleh GitHub Actions — tanpa akun, tanpa server
+layanan, digabung jadi satu guide, horizon 6 hari ke depan. Grab penuh
+semua sumber jalan **tiap 5 hari** (00:30 WIB); di hari-hari antaranya
+RCTI+ & MAXstream di-refresh **tiap hari** (00:30 WIB) karena dua sumber
+itu hanya menyediakan jadwal hari ini. Semua oleh GitHub Actions — tanpa akun, tanpa server
 sendiri, tinggal tempel link-nya ke pemutar IPTV.
 
 Semua jam dalam zona **Asia/Jakarta (WIB, +0700)**. Repo ini hanya berisi
@@ -62,8 +64,10 @@ tidak ada stream, playlist, atau konten video.
 
 ### Otomatisasi
 
-- GitHub Actions menjalankan grabber tiap 00:30 WIB (1x sehari, horizon 6 hari), plus bisa
-  dijalankan manual dari tab Actions (input `days` untuk horizon)
+- GitHub Actions jalan tiap 00:30 WIB: grab penuh semua sumber (horizon
+  6 hari) tiap 5 hari, refresh RCTI+ & MAXstream saja di hari lainnya.
+  Bisa juga dijalankan manual dari tab Actions (input `days` untuk horizon,
+  `mode` auto/full/refresh)
 - Satu sumber gagal/down tidak menggagalkan guide: sumber lain tetap
   diterbitkan dan kegagalannya tercatat di `status.json`
 - Kalau total acara anjlok di bawah ambang aman, `guide.xml` lama
@@ -144,7 +148,8 @@ EPG eksternal, misalnya:
 
 | Waktu (WIB) | Isi |
 |---|---|
-| 00:30 | Guide 6 hari ke depan dari semua sumber |
+| 00:30, tiap 5 hari | Grab penuh: guide 6 hari ke depan dari semua sumber |
+| 00:30, hari lainnya | Refresh RCTI+ & MAXstream (jadwal hari ini disisipkan ke guide) |
 
 Hasil tiap run bisa dicek di [`status.json`](status.json): waktu
 pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
@@ -166,7 +171,8 @@ pengambilan, jumlah channel/acara per sumber, dan horizon guide-nya.
 
 - [`status.json`](status.json) — status pengambilan terakhir per sumber
 - [`channels.json`](channels.json) — daftar channel + `tvg-id` guide gabungan
-- Guide diperbarui otomatis 1x sehari (00:30 WIB), horizon 6 hari dari repo
+- Guide diperbarui otomatis (00:30 WIB): grab penuh horizon 6 hari tiap
+  5 hari, refresh RCTI+ & MAXstream harian, dari repo
   source terpisah yang tidak dipublikasikan; repo ini hanya berisi
   hasil EPG-nya
 
