@@ -47,9 +47,6 @@
   <programme start="20261225230000 +0700" stop="20261226010000 +0700" channel="GTV.id">
     <title lang="id">Janji Seorang Ibu</title>
   </programme>
-  <programme start="20261225041500 +0700" stop="20261225053000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi</title>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="iNews.id">
     <title lang="id">Indonesia Raya</title>
   </programme>
@@ -139,9 +136,6 @@
   </programme>
   <programme start="20261225230000 +0700" stop="20261226010000 +0700" channel="MNCTV.id">
     <title lang="id">Christmas Celebration 2026</title>
-  </programme>
-  <programme start="20261225030000 +0700" stop="20261225051500 +0700" channel="RCTI.id">
-    <title lang="id">Misa Natal Vatikan</title>
   </programme>
   <programme start="20261225051500 +0700" stop="20261225054500 +0700" channel="RCTI.id">
     <title lang="id">Seputar iNews</title>

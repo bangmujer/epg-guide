@@ -701,10 +701,6 @@
     <title lang="id">Fermented Food S1 - Eps.1</title>
     <desc lang="id">Greenland, ujung utara bumi dan negeri salju dan es. Desa paling utara di Greenland, Siorapaluk.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="AlJazeera.id">
-    <title lang="id">News Live</title>
-    <desc lang="id">Berita dan analisis terkini dari seluruh dunia.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="AlJazeera.id">
     <title lang="id">Inside Story</title>
     <desc lang="id">Di balik berita utama, Al Jazeera mengupas inti berita hari ini. Al Jazeera mendapatkan kisah dari dalam dari beberapa pemikir terbaik di Timur Tengah dan sekitarnya.</desc>
@@ -1081,10 +1077,6 @@
     <title lang="id">Jeremy Wade's Dark Waters S1 - Ep. 3 Ice Age Predator</title>
     <desc lang="id">Nelayan dan petualang, Jeremy Wade, melakukan perjalanan ke Alaska untuk mengetahui apa yang terjadi pada salmon raja – atlet kuat di dunia salmon.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="ANTARATV.id">
-    <title lang="id">30 Menit</title>
-    <desc lang="id">Talkshow ANTARA dengan menghadirkan narasumber membahas isu - isu penting.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="ANTARATV.id">
     <title lang="id">Warung KPK</title>
     <desc lang="id">Komedi situasi yang memotret tindakan korupsi dan pencegahannya.</desc>
@@ -1289,237 +1281,229 @@
     <title lang="id">Hoaks atau Benar</title>
     <desc lang="id">Acara sajian redaksi ANTARA yang menguji keakuratan isu - isu simpang siur di tengah masyarakat.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="Arirang.id">
-    <title lang="id">News Generation - Eps. 4</title>
-    <desc lang="id">News Generation adalah program berita harian Arirang TV yang membahas tren terbaru dan isu-isu terkini yang memengaruhi masyarakat usia dua puluhan dan tiga puluhan.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="Arirang.id">
-    <title lang="id">Moo No Plan - Eps. 14</title>
+    <title lang="id">Moo No Plan -  Eps. 14</title>
     <desc lang="id">Acara ragam perjalanan kuliner (mukbang) tanpa rencana yang dibawakan oleh Jun Hyun-moo, sementara Arirang merujuk pada lagu rakyat tradisional Korea serta tajuk proyek besar BTS baru-baru ini.</desc>
   </programme>
   <programme start="20261225060000 +0700" stop="20261225063000 +0700" channel="Arirang.id">
-    <title lang="id">Premium Collection - Eps. 199</title>
+    <title lang="id">Premium Collection -  Eps. 199</title>
     <desc lang="id">Program kurasi yang menyajikan konten-konten berkualitas tinggi dari arsip Arirang.</desc>
   </programme>
   <programme start="20261225063000 +0700" stop="20261225070000 +0700" channel="Arirang.id">
-    <title lang="id">Re: Space - Eps. 2</title>
+    <title lang="id">Re: Space -  Eps. 2</title>
     <desc lang="id">Re:Space, mengeksplorasi nilai tersembunyi dari ruang-ruang dengan mengungkap kisah, sejarah, dan orang-orang di baliknya.</desc>
   </programme>
   <programme start="20261225070000 +0700" stop="20261225080000 +0700" channel="Arirang.id">
-    <title lang="id">K-Popcon - Eps. 2</title>
+    <title lang="id">K-Popcon -  Eps. 2</title>
     <desc lang="id">Acara hiburan musik dan budaya pop yang mengulas fenomena global K-Pop, profil idola terkini, tren konser, hingga kisah menarik di balik kesuksesan industri kreatif Korea Selatan.</desc>
   </programme>
   <programme start="20261225080000 +0700" stop="20261225083000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Dive - Eps. 4</title>
+    <title lang="id">K-Culture Dive -  Eps. 4</title>
     <desc lang="id">K-Culture Dive, kita akan menyelami lebih dalam inti budaya Korea, hiburan Korea sehari-hari dan berita budaya AI.</desc>
   </programme>
   <programme start="20261225083000 +0700" stop="20261225090000 +0700" channel="Arirang.id">
-    <title lang="id">2026 Come Together Music Fest - Eps. 3</title>
+    <title lang="id">2026 Come Together Music Fest -  Eps. 3</title>
     <desc lang="id">Program dan proyek dukungan yang menampilkan grup musik juara dari berbagai wilayah di seluruh Korea Selatan.</desc>
   </programme>
   <programme start="20261225090000 +0700" stop="20261225093000 +0700" channel="Arirang.id">
-    <title lang="id">Within The Frame - Eps. 4</title>
+    <title lang="id">Within The Frame -  Eps. 4</title>
     <desc lang="id">Mulai dari politik, ekonomi, kebijakan luar negeri, dan budaya, "Within The Frame" adalah program analisis mendalam harian yang membahas berbagai topik setiap harinya.</desc>
   </programme>
   <programme start="20261225093000 +0700" stop="20261225095000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-Stage - Eps. 51</title>
+    <title lang="id">K-Culture Minutes: K-Stage -  Eps. 51</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225095000 +0700" stop="20261225100000 +0700" channel="Arirang.id">
-    <title lang="id">Hello, K-Heritage - Eps. 9</title>
+    <title lang="id">Hello, K-Heritage -  Eps. 9</title>
     <desc lang="id">Program dokumenter budaya yang mengajak penonton menjelajahi keindahan warisan sejarah, tradisi klasik, serta seni arsitektur khas Korea Selatan yang tetap lestari di tengah modernisasi.</desc>
   </programme>
   <programme start="20261225100000 +0700" stop="20261225103000 +0700" channel="Arirang.id">
-    <title lang="id">Countryside Escape - Eps. 9</title>
+    <title lang="id">Countryside Escape -  Eps. 9</title>
     <desc lang="id">Arirang TV secara rutin memproduksi segmen budaya, berita, dan gaya hidup yang berfokus pada keindahan tersembunyi di luar kota megapolitan Seoul.</desc>
   </programme>
   <programme start="20261225103000 +0700" stop="20261225105000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 208</title>
+    <title lang="id">Arirang Special -  Eps. 208</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225105000 +0700" stop="20261225110000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 18</title>
+    <title lang="id">Arirang Special -  Eps. 18</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225110000 +0700" stop="20261225113000 +0700" channel="Arirang.id">
-    <title lang="id">Overdose On You - Eps. 1</title>
+    <title lang="id">Overdose On You -  Eps. 1</title>
     <desc lang="id">Menyimpan rahasia supranatural di balik pil peredam, Taeo dan Seoa dipaksa menjadi pasangan resmi oleh agensi setelah rahasia Seoa terbongkar dan video ciuman mereka bocor.</desc>
   </programme>
   <programme start="20261225113000 +0700" stop="20261225120000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 243</title>
+    <title lang="id">Arirang Special -  Eps. 243</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225120000 +0700" stop="20261225121500 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-People - Eps. 32</title>
+    <title lang="id">K-Culture Minutes: K-People -  Eps. 32</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225121500 +0700" stop="20261225123000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-People - Eps. 33</title>
+    <title lang="id">K-Culture Minutes: K-People -  Eps. 33</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225123000 +0700" stop="20261225125000 +0700" channel="Arirang.id">
-    <title lang="id">K-Arts Artists - Eps. 26</title>
+    <title lang="id">K-Arts Artists -  Eps. 26</title>
     <desc lang="id">Program yang mengeksplorasi proses kreatif, filosofi, dan karya-karya luar biasa dari para maestro di bidang seni rupa, pertunjukan, dan desain.</desc>
   </programme>
   <programme start="20261225125000 +0700" stop="20261225130000 +0700" channel="Arirang.id">
-    <title lang="id">Heritage Walks With Little Friend - Eps. 8</title>
+    <title lang="id">Heritage Walks With Little Friend -  Eps. 8</title>
     <desc lang="id">Program edukasi yang menyenangkan di mana pemandu dan teman kecil menjelajahi situs-situs warisan dunia UNESCO di Korea sambil menceritakan sejarah di baliknya dengan bahasa yang ringan.</desc>
   </programme>
   <programme start="20261225130000 +0700" stop="20261225133000 +0700" channel="Arirang.id">
-    <title lang="id">Moo No Plan - Eps. 15</title>
+    <title lang="id">Moo No Plan -  Eps. 15</title>
     <desc lang="id">Acara ragam perjalanan kuliner (mukbang) tanpa rencana yang dibawakan oleh Jun Hyun-moo, sementara Arirang merujuk pada lagu rakyat tradisional Korea serta tajuk proyek besar BTS baru-baru ini.</desc>
   </programme>
   <programme start="20261225133000 +0700" stop="20261225135000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-Now - Eps. 51</title>
+    <title lang="id">K-Culture Minutes: K-Now -  Eps. 51</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225135000 +0700" stop="20261225140000 +0700" channel="Arirang.id">
-    <title lang="id">Hello, K-Heritage - Eps. 10</title>
+    <title lang="id">Hello, K-Heritage -  Eps. 10</title>
     <desc lang="id">Program dokumenter budaya yang mengajak penonton menjelajahi keindahan warisan sejarah, tradisi klasik, serta seni arsitektur khas Korea Selatan yang tetap lestari di tengah modernisasi.</desc>
   </programme>
   <programme start="20261225140000 +0700" stop="20261225143000 +0700" channel="Arirang.id">
-    <title lang="id">The Making Of K-Pop - Eps. 9</title>
+    <title lang="id">The Making Of K-Pop -  Eps. 9</title>
     <desc lang="id">Menelusuri jejak para artis dan produser perintis yang meletakkan dasar bagi K-pop, serta mengungkap kisah di balik musik yang memikat dunia.</desc>
   </programme>
   <programme start="20261225143000 +0700" stop="20261225150000 +0700" channel="Arirang.id">
-    <title lang="id">Countryside Escape - Eps. 10</title>
+    <title lang="id">Countryside Escape -  Eps. 10</title>
     <desc lang="id">Arirang TV secara rutin memproduksi segmen budaya, berita, dan gaya hidup yang berfokus pada keindahan tersembunyi di luar kota megapolitan Seoul.</desc>
   </programme>
   <programme start="20261225150000 +0700" stop="20261225160000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 124</title>
+    <title lang="id">Arirang Special -  Eps. 124</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225160000 +0700" stop="20261225170000 +0700" channel="Arirang.id">
-    <title lang="id">Culture Crunch - Eps. 5</title>
+    <title lang="id">Culture Crunch -  Eps. 5</title>
     <desc lang="id">Culture Crunch, menciptakan ruang di mana Anda dapat mempelajari sesuatu yang baru, bersenang-senang sambil melakukannya, dan semoga mendapatkan percikan inspirasi.</desc>
   </programme>
   <programme start="20261225170000 +0700" stop="20261225171000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang News - Eps. 1</title>
+    <title lang="id">Arirang News -  Eps. 1</title>
     <desc lang="id">Arirang News menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225171000 +0700" stop="20261225173000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-Now - Eps. 51</title>
+    <title lang="id">K-Culture Minutes: K-Now -  Eps. 51</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225173000 +0700" stop="20261225180000 +0700" channel="Arirang.id">
-    <title lang="id">The Making Of K-Pop - Eps. 9</title>
+    <title lang="id">The Making Of K-Pop -  Eps. 9</title>
     <desc lang="id">Menelusuri jejak para artis dan produser perintis yang meletakkan dasar bagi K-pop, serta mengungkap kisah di balik musik yang memikat dunia.</desc>
   </programme>
   <programme start="20261225180000 +0700" stop="20261225190000 +0700" channel="Arirang.id">
-    <title lang="id">Simply K-Pop 2026 - Eps. 3</title>
+    <title lang="id">Simply K-Pop 2026 -  Eps. 3</title>
     <desc lang="id">Acara musik ikonik Arirang yang menampilkan penampilan panggung dari grup idol K-Pop populer dan pendatang baru paling bersinar tahun ini. Program ini memberikan pengalaman konser yang interaktif bagi penggemar global.</desc>
   </programme>
   <programme start="20261225190000 +0700" stop="20261225200000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 101</title>
+    <title lang="id">Arirang Special -  Eps. 101</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225200000 +0700" stop="20261225203000 +0700" channel="Arirang.id">
-    <title lang="id">Moo No Plan - Eps. 15</title>
+    <title lang="id">Moo No Plan -  Eps. 15</title>
     <desc lang="id">Acara ragam perjalanan kuliner (mukbang) tanpa rencana yang dibawakan oleh Jun Hyun-moo, sementara Arirang merujuk pada lagu rakyat tradisional Korea serta tajuk proyek besar BTS baru-baru ini.</desc>
   </programme>
   <programme start="20261225203000 +0700" stop="20261225205000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-Now - Eps. 51</title>
+    <title lang="id">K-Culture Minutes: K-Now -  Eps. 51</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225205000 +0700" stop="20261225210000 +0700" channel="Arirang.id">
-    <title lang="id">Hello, K-Heritage - Eps. 10</title>
+    <title lang="id">Hello, K-Heritage -  Eps. 10</title>
     <desc lang="id">Program dokumenter budaya yang mengajak penonton menjelajahi keindahan warisan sejarah, tradisi klasik, serta seni arsitektur khas Korea Selatan yang tetap lestari di tengah modernisasi.</desc>
   </programme>
   <programme start="20261225210000 +0700" stop="20261225212000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 198</title>
+    <title lang="id">Arirang Special -  Eps. 198</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225212000 +0700" stop="20261225213000 +0700" channel="Arirang.id">
-    <title lang="id">Koreans Are Weird!? - Eps. 5</title>
+    <title lang="id">Koreans Are Weird!? -  Eps. 5</title>
     <desc lang="id">Seekor anjing berbasis kecerdasan buatan (AI) generatif yang mengupas kebiasaan sehari-hari masyarakat Korea Selatan, aturan sosial tak tertulis, serta tips perjalanan bagi pengunjung mancanegara.</desc>
   </programme>
   <programme start="20261225213000 +0700" stop="20261225220000 +0700" channel="Arirang.id">
-    <title lang="id">The Making Of K-Pop - Eps. 9</title>
+    <title lang="id">The Making Of K-Pop -  Eps. 9</title>
     <desc lang="id">Menelusuri jejak para artis dan produser perintis yang meletakkan dasar bagi K-pop, serta mengungkap kisah di balik musik yang memikat dunia.</desc>
   </programme>
   <programme start="20261225220000 +0700" stop="20261225230000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 123</title>
+    <title lang="id">Arirang Special -  Eps. 123</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225230000 +0700" stop="20261225231000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang News - Eps. 1</title>
+    <title lang="id">Arirang News -  Eps. 1</title>
     <desc lang="id">Arirang News menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261225231000 +0700" stop="20261225233000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-Market - Eps. 8</title>
+    <title lang="id">K-Culture Minutes: K-Market -  Eps. 8</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261225233000 +0700" stop="20261226000000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 243</title>
+    <title lang="id">Arirang Special -  Eps. 243</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261226000000 +0700" stop="20261226001500 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-People - Eps. 32</title>
+    <title lang="id">K-Culture Minutes: K-People -  Eps. 32</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261226001500 +0700" stop="20261226003000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-People - Eps. 33</title>
+    <title lang="id">K-Culture Minutes: K-People -  Eps. 33</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261226003000 +0700" stop="20261226010000 +0700" channel="Arirang.id">
-    <title lang="id">Countryside Escape - Eps. 10</title>
+    <title lang="id">Countryside Escape -  Eps. 10</title>
     <desc lang="id">Arirang TV secara rutin memproduksi segmen budaya, berita, dan gaya hidup yang berfokus pada keindahan tersembunyi di luar kota megapolitan Seoul.</desc>
   </programme>
   <programme start="20261226010000 +0700" stop="20261226020000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 124</title>
+    <title lang="id">Arirang Special -  Eps. 124</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261226020000 +0700" stop="20261226023000 +0700" channel="Arirang.id">
-    <title lang="id">Cop31: Turning Pledges To Progress - Eps. 1</title>
+    <title lang="id">Cop31: Turning Pledges To Progress -  Eps. 1</title>
     <desc lang="id">Pada COP31, membangun pasar karbon yang benar-benar dipercaya oleh para pembeli dapat menentukan apakah berbagai janji akan terealisasi menjadi pengurangan emisi yang nyata.</desc>
   </programme>
   <programme start="20261226023000 +0700" stop="20261226025000 +0700" channel="Arirang.id">
-    <title lang="id">K-Culture Minutes: K-Now - Eps. 51</title>
+    <title lang="id">K-Culture Minutes: K-Now -  Eps. 51</title>
     <desc lang="id">Rangkaian program budaya harian yang dirancang untuk mendekatkan pemirsa dengan budaya sehari-hari Korea.</desc>
   </programme>
   <programme start="20261226025000 +0700" stop="20261226030000 +0700" channel="Arirang.id">
-    <title lang="id">Hello, K-Heritage - Eps. 10</title>
+    <title lang="id">Hello, K-Heritage -  Eps. 10</title>
     <desc lang="id">Program dokumenter budaya yang mengajak penonton menjelajahi keindahan warisan sejarah, tradisi klasik, serta seni arsitektur khas Korea Selatan yang tetap lestari di tengah modernisasi.</desc>
   </programme>
   <programme start="20261226030000 +0700" stop="20261226040000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 103</title>
+    <title lang="id">Arirang Special -  Eps. 103</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261226040000 +0700" stop="20261226043000 +0700" channel="Arirang.id">
-    <title lang="id">The Making Of K-Pop - Eps. 9</title>
+    <title lang="id">The Making Of K-Pop -  Eps. 9</title>
     <desc lang="id">Menelusuri jejak para artis dan produser perintis yang meletakkan dasar bagi K-pop, serta mengungkap kisah di balik musik yang memikat dunia.</desc>
   </programme>
   <programme start="20261226043000 +0700" stop="20261226045000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 208</title>
+    <title lang="id">Arirang Special -  Eps. 208</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261226045000 +0700" stop="20261226050000 +0700" channel="Arirang.id">
-    <title lang="id">Koreans Are Weird!? - Eps. 5</title>
+    <title lang="id">Koreans Are Weird!? -  Eps. 5</title>
     <desc lang="id">Seekor anjing berbasis kecerdasan buatan (AI) generatif yang mengupas kebiasaan sehari-hari masyarakat Korea Selatan, aturan sosial tak tertulis, serta tips perjalanan bagi pengunjung mancanegara.</desc>
   </programme>
   <programme start="20261226050000 +0700" stop="20261226053000 +0700" channel="Arirang.id">
-    <title lang="id">Arirang Special - Eps. 243</title>
+    <title lang="id">Arirang Special -  Eps. 243</title>
     <desc lang="id">Arirang Special menyajikan berita terkini tentang Nasional/Politik, Korea Utara, Ekonomi, IT-Sains, Kebijakan Luar Negeri, Dunia, Kehidupan-Budaya Korea.</desc>
   </programme>
   <programme start="20261226053000 +0700" stop="20261226060000 +0700" channel="Arirang.id">
-    <title lang="id">Moo No Plan - Eps. 15</title>
+    <title lang="id">Moo No Plan -  Eps. 15</title>
     <desc lang="id">Acara ragam perjalanan kuliner (mukbang) tanpa rencana yang dibawakan oleh Jun Hyun-moo, sementara Arirang merujuk pada lagu rakyat tradisional Korea serta tajuk proyek besar BTS baru-baru ini.</desc>
   </programme>
   <programme start="20261226060000 +0700" stop="20261226063000 +0700" channel="Arirang.id">
-    <title lang="id">K-Stage Pan - Eps. 166</title>
+    <title lang="id">K-Stage Pan -  Eps. 166</title>
     <desc lang="id">Program yang menampilkan kolaborasi unik atau pertunjukan tematik yang menonjolkan kreativitas seniman Korea dalam skala panggung yang artistik.</desc>
   </programme>
   <programme start="20261226063000 +0700" stop="20261226065000 +0700" channel="Arirang.id">
-    <title lang="id">Drawing Diary - Eps. 4</title>
+    <title lang="id">Drawing Diary -  Eps. 4</title>
     <desc lang="id">Temukan ide dan inspirasi terbaik Pinterest untuk buku harian menggambar. Dapatkan inspirasi dan coba hal-hal baru.</desc>
   </programme>
   <programme start="20261226065000 +0700" stop="20261226070000 +0700" channel="Arirang.id">
-    <title lang="id">Fishing In The Museum - Eps. 1</title>
+    <title lang="id">Fishing In The Museum -  Eps. 1</title>
     <desc lang="id">Melihat museum dari sudut pandang berbeda. Menelusuri jejak sejarah dan seni melalui benda-benda antik yang menyimpan cerita unik, seolah memancing keluar fakta tersembunyi di balik koleksi museum ternama.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="BBCNews.id">
-    <title lang="id">Verified Live</title>
-    <desc lang="id">Matthew Amroliwala menyajikan semua berita terbaru dari seluruh dunia dan Inggris, secara langsung dari London.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="BBCNews.id">
     <title lang="id">Verified Live</title>
@@ -1745,14 +1729,6 @@
     <title lang="id">Verified Live</title>
     <desc lang="id">Matthew Amroliwala menyajikan semua berita terbaru dari seluruh dunia dan Inggris, secara langsung dari London.</desc>
   </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="BeritaSatu.id">
-    <title lang="id">Berita Satu Malam</title>
-    <desc lang="id">Program Berita di Malam hari yang akan menyajikan berita ter-update dan terkini di setiap malamnya dan dikemas secara menarik</desc>
-  </programme>
-  <programme start="20261225044500 +0700" stop="20261225053000 +0700" channel="BeritaSatu.id">
-    <title lang="id">Berita Satu Malam</title>
-    <desc lang="id">Program Berita di Malam hari yang akan menyajikan berita ter-update dan terkini di setiap malamnya dan dikemas secara menarik</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="BeritaSatu.id">
     <title lang="id">Mitos Tengah Malam</title>
     <desc lang="id">Program misteri yang menguak rahasia tersembunyi dari sebuah mitos</desc>
@@ -1905,10 +1881,6 @@
     <title lang="id">Supercar Championship</title>
     <desc lang="id">Kejuaran Balap Mobil, bersifat Ekstrim yang di sajikan dengan kompetisi tahunan</desc>
   </programme>
-  <programme start="20261225040000 +0700" stop="20261225053000 +0700" channel="BioskopIndonesia.id">
-    <title lang="id">7 Hari Kemudian</title>
-    <desc lang="id">Mike, cowok playboy sekolah terkenal suka mempermainkan cewek. Fika mantan pacar Mike meninggal dunia karena bunuh diri. Amanda dan teman-temannya berencana membuat jera Mike. Mereka mengatur strategi untuk menjebak Mike.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225070000 +0700" channel="BioskopIndonesia.id">
     <title lang="id">Gagal Married</title>
     <desc lang="id">Raline bersama Rega, pacarnya, berencana untuk menikah. Segala persiapan pernikahan sudah dirancang Raline. Tiba-tiba Rega bertemu dengan Nesha, mantan pacarnya, dan masih saling menyukai.</desc>
@@ -1976,10 +1948,6 @@
   <programme start="20261226053000 +0700" stop="20261226070000 +0700" channel="BioskopIndonesia.id">
     <title lang="id">Jamu Tolak Galau</title>
     <desc lang="id">Perjuangan seorang ibu untuk menjodohkan anak gadisnya dengan seorang penjual jamu ganteng. Banyak kejadian konyol yang terjadi. Apakah perjodohan ini akan berhasil?</desc>
-  </programme>
-  <programme start="20261225044500 +0700" stop="20261225053000 +0700" channel="BTV.id">
-    <title lang="id">Berita Satu Malam</title>
-    <desc lang="id">Program berita di malam hari yang akan menyajikan berita ter-update dan terkini di setiap malamnya dan dikemas secara menarik</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225063000 +0700" channel="BTV.id">
     <title lang="id">Mitos Tengah Malam</title>
@@ -2080,10 +2048,6 @@
   <programme start="20261226063000 +0700" stop="20261226073000 +0700" channel="BTV.id">
     <title lang="id">Supercar Championship</title>
     <desc lang="id">Kejuaran balap mobil, bersifat ekstrim yang di sajikan dengan kompetisi tahunan.</desc>
-  </programme>
-  <programme start="20261225044500 +0700" stop="20261225051500 +0700" channel="CartoonNetwork.id">
-    <title lang="id">Adventure Time</title>
-    <desc lang="id">Finn si manusia dan Jake anjing ajaib menjelajahi Negeri Ooo dalam petualangan aneh dan imajinatif, memadukan humor, aksi, serta makna filosofis mendalam.</desc>
   </programme>
   <programme start="20261225051500 +0700" stop="20261225060000 +0700" channel="CartoonNetwork.id">
     <title lang="id">Steven Universe</title>
@@ -2569,10 +2533,6 @@
     <title lang="id">TV Drama</title>
     <desc lang="id">Drama televisi produksi Tiongkok yang ditayangkan di channel CCTV4</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="CGTNDocumentary.id">
-    <title lang="id">Humanities and Geography: Nature Wardens V 1</title>
-    <desc lang="id">Sebuah rubrik yang dikhususkan untuk alam dan satwa liar Tiongkok, masyarakat yang hidup berdampingan dengan mereka, dan bentang alam yang luas dan beragam yang menjadi tantangan bagi mereka semua.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="CGTNDocumentary.id">
     <title lang="id">Living China: Business Across Borders 4</title>
     <desc lang="id">Kisah nyata yang diceritakan dari sudut pandang pribadi. Mengharukan, dramatis, kesedihan dan kegembiraan, diungkapkan secara tegas dan tenang. Saksikan dengan saksama untuk melihat .</desc>
@@ -2905,10 +2865,6 @@
     <title lang="id">Meet Me There: Eps. 1 - Where the Past Still Speaks</title>
     <desc lang="id">Seri ini melihat keterikatan emosional yang dimiliki orang dengan tempat dan mengeksplorasi bagaimana ingatan individu tentang tempat yang sama dapat berbeda dari orang-orang yang berbagi tempat tersebut dengannya.</desc>
   </programme>
-  <programme start="20261225043300 +0700" stop="20261225052000 +0700" channel="ChineseDrama.id">
-    <title lang="id">Huo Yuanjia - Eps. 9</title>
-    <desc lang="id">Akhir Dinasti Qing: Huo Yuanjia yang dulu lemah diam-diam menguasai bela diri, menyatukan perguruan, dan bersama muridnya menantang petarung asing demi kehormatan negeri.</desc>
-  </programme>
   <programme start="20261225052000 +0700" stop="20261225060300 +0700" channel="ChineseDrama.id">
     <title lang="id">Demi Gods &amp; Semi Devils - Eps. 12</title>
     <desc lang="id">Qiao Feng yang difitnah keturunan Qitan bersaudara dengan Duan Yu dan Xu Zhu di tengah konflik Han-Liao. Terbuang dan berduka atas Azhu, ketiganya menempuh takdir besar serta konflik cinta di dunia persilatan.</desc>
@@ -3100,10 +3056,6 @@
   <programme start="20261226054000 +0700" stop="20261226072000 +0700" channel="CinemaWorld.id">
     <title lang="id">Premiere Affaire</title>
     <desc lang="id">Nora, seorang pengacara muda yang belum berpengalaman dalam pembelaan kriminal, ditugaskan untuk menangani kasus seorang remaja yang dituduh membunuh tetangganya.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="CNBCAsia.id">
-    <title lang="id">Squawk On The Street - Eps. 3</title>
-    <desc lang="id">Berkantor pusat langsung di lantai Bursa Efek New York (NYSE) tempat perusahaan-perusahaan terbesar di dunia berdagang, Squawk On The Street melacak pergerakan setiap saham.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="CNBCAsia.id">
     <title lang="id">Squawk On The Street - Eps. 4</title>
@@ -3373,10 +3325,6 @@
     <title lang="id">CNBC Originals</title>
     <desc lang="id">CNBC Originals menyajikan investigasi mendalam dan laporan khusus mengenai dunia bisnis, ekonomi global, serta profil tokoh-tokoh paling berpengaruh di dunia</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="CNBCIndonesia.id">
-    <title lang="id">Number's Bite</title>
-    <desc lang="id">Merupakan program unggulan CNBC Indonesia, Number's Bite menganalisis angka-angka statistik berserta dampaknya bagi perekonomian dunia.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="CNBCIndonesia.id">
     <title lang="id">Number's Bite</title>
     <desc lang="id">Merupakan program unggulan CNBC Indonesia, Number's Bite menganalisis angka-angka statistik berserta dampaknya bagi perekonomian dunia.</desc>
@@ -3600,10 +3548,6 @@
   <programme start="20261226063000 +0700" stop="20261226070000 +0700" channel="CNBCIndonesia.id">
     <title lang="id">Cuap Cuap Cuan</title>
     <desc lang="id">Saksikan podcast yang dapat memberikan Anda banyak informasi mengenai dunia ekonomi, bisnis dan investasi dengan cara yang menyenangkan.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="CNNIndonesia.id">
-    <title lang="id">Redaksi</title>
-    <desc lang="id">Menyajikan berita terkini yang sedang tren dan inspiratif, termasuk berita teknologi yang dekat dengan kehidupan sehari-hari. Program ini dikemas dalam format yang lebih ringan dan menghibur.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="CNNIndonesia.id">
     <title lang="id">CNN Indonesia News Update</title>
@@ -3953,14 +3897,6 @@
     <title lang="id">The Situation Room</title>
     <desc lang="id">Wolf Blitzer dan Pamela Brown hadir di pusat komando untuk menyajikan berita terkini, topik politik, serta laporan-laporan istimewa dari berbagai penjuru dunia.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225051500 +0700" channel="DAAITV.id">
-    <title lang="id">Lentera Kehidupan</title>
-    <desc lang="id">Program motivasi yang memberikan solusi dan inspirasi bagi kehidupan kita.</desc>
-  </programme>
-  <programme start="20261225051500 +0700" stop="20261225053000 +0700" channel="DAAITV.id">
-    <title lang="id">DAAI Inspirasi</title>
-    <desc lang="id">DAAI Inspirasi menyajikan kisah keteladanan hidup yang dapat meraih kebijaksanaan dan kedamaian hati untuk diterapkan sehari - hari melalui kepedulian terhadap sesama dan lingkungan.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="DAAITV.id">
     <title lang="id">Pelindung Alam</title>
     <desc lang="id">Kisah perjuangan para sosok yang berdedikasi menjaga kelestarian lingkungan dan melindungi ekosistem dari kerusakan.</desc>
@@ -4104,10 +4040,6 @@
   <programme start="20261226060000 +0700" stop="20261226123000 +0700" channel="DAAITV.id">
     <title lang="id">Halo Indonesia</title>
     <desc lang="id">Program yang menyajikan beragam berita juga informasi menarik khas redaksi dan bincang santai bersama narasumber disajikan dalam Halo Indonesia.</desc>
-  </programme>
-  <programme start="20261225044000 +0700" stop="20261225053000 +0700" channel="DiscoveryAsia.id">
-    <title lang="id">Awesome Backpackers S2 - Eps.5</title>
-    <desc lang="id">Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225062000 +0700" channel="DiscoveryAsia.id">
     <title lang="id">Master Of Savours S1 - Eps.7</title>
@@ -4373,10 +4305,6 @@
     <title lang="id">The Tech Bro Murders S1: Eps. 4 - Rich And Reckless</title>
     <desc lang="id">Mengupas sisi gelap dunia teknologi di Silicon Valley, menelusuri kasus-kasus pembunuhan menggemparkan yang melibatkan ambisi, kekayaan, dan pengkhianatan para pelaku industri digital.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="DMITV.id">
-    <title lang="id">Syiar Peradaban Bersama Syafruddin</title>
-    <desc lang="id">Tawaf TV adalah stasiun berita dunia Islam pertama di Indonesia dan merupakan program religi yang menghadirkan berbagai tayangan dan informasi bagi umat islam.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="DMITV.id">
     <title lang="id">Hikayat</title>
     <desc lang="id">Tawaf TV adalah stasiun berita dunia Islam pertama di Indonesia dan merupakan program religi yang menghadirkan berbagai tayangan dan informasi bagi umat islam.</desc>
@@ -4552,10 +4480,6 @@
   <programme start="20261226063000 +0700" stop="20261226070000 +0700" channel="DMITV.id">
     <title lang="id">Jelajah Surau</title>
     <desc lang="id">Tawaf TV adalah stasiun berita dunia Islam pertama di Indonesia dan merupakan program religi yang menghadirkan berbagai tayangan dan informasi bagi umat islam.</desc>
-  </programme>
-  <programme start="20261225050500 +0700" stop="20261225053000 +0700" channel="DreamWorks.id">
-    <title lang="id">Kung Fu Panda: The Paws Of Destiny</title>
-    <desc lang="id">Empat panda muda memperoleh kekuatan misterius setelah bertemu Po. Mereka berlatih menguasai kemampuan baru sambil menghadapi ancaman berbahaya dan belajar memahami arti keberanian, tanggung jawab, serta kerja sama.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225055500 +0700" channel="DreamWorks.id">
     <title lang="id">Kung Fu Panda: The Paws Of Destiny</title>
@@ -5093,14 +5017,6 @@
     <title lang="id">Kumis - Eps. 315</title>
     <desc lang="id">Kumis (Kupas Misteri) Podcast menyajikan segment yang berkaitan dengan hal-hal berbau misteri dan berbincang-bincang bersama narasumber.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225051500 +0700" channel="DWTV.id">
-    <title lang="id">DW News</title>
-    <desc lang="id">Program ini menyuguhkan latar belakang dan analisis mengenai berbagai topik di Asia . Fokus acara ini adalah hubungan internasional dan isu - isu yang terkait dengan demokrasi serta HAM</desc>
-  </programme>
-  <programme start="20261225051500 +0700" stop="20261225053000 +0700" channel="DWTV.id">
-    <title lang="id">Best of DW-online Content</title>
-    <desc lang="id">Acara spesial yang disiarkan dengan tampilan yang menarik bagi para pemirsa.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="DWTV.id">
     <title lang="id">In Good Shape</title>
     <desc lang="id">Stres, kecemasan, dan depresi dapat berdampak buruk - baik dalam kondisi normal maupun situasi khusus seperti ujian. Bagaimana penderita bisa menemukan jalan keluar dan mendapatkan kembali keseimbangan mentalnya?</desc>
@@ -5408,14 +5324,6 @@
   <programme start="20261226063000 +0700" stop="20261226070000 +0700" channel="DWTV.id">
     <title lang="id">Eco India</title>
     <desc lang="id">Mulai dari menyelamatkan burung di perkotaan dan mengubah lahan kosong perkotaan hingga mendaur ulang fosfor untuk pupuk dan menjaga dari kenaikan permukaan laut bagaimana kita dapat menjaga lingkungan, sumber daya, dan kota kita</desc>
-  </programme>
-  <programme start="20261225050021 +0700" stop="20261225051221 +0700" channel="Euronews.id">
-    <title lang="id">The European Debrief</title>
-    <desc lang="id">Berita terkini, berita mendesak, analisis, dan wawancara langsung dari Pusat Berita Eropa.</desc>
-  </programme>
-  <programme start="20261225051221 +0700" stop="20261225053021 +0700" channel="Euronews.id">
-    <title lang="id">News</title>
-    <desc lang="id">Berita-berita teratas saat ini.</desc>
   </programme>
   <programme start="20261225053021 +0700" stop="20261225054221 +0700" channel="Euronews.id">
     <title lang="id">The European Debrief</title>
@@ -5797,10 +5705,6 @@
     <title lang="id">News</title>
     <desc lang="id">Berita-berita teratas saat ini.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="FashionTV.id">
-    <title lang="id">Fashion Magazines</title>
-    <desc lang="id">Jelajahi berbagai majalah mode terbaik saat ini kendaraan impian mewah dan sumber inspirasi. Lihatlah pembaruan terbaru pandangan lucu dan wawasan mode</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="FashionTV.id">
     <title lang="id">Fashion Magazines</title>
     <desc lang="id">Jelajahi berbagai majalah mode terbaik saat ini kendaraan impian mewah dan sumber inspirasi. Lihatlah pembaruan terbaru pandangan lucu dan wawasan mode</desc>
@@ -6005,10 +5909,6 @@
     <title lang="id">Top Models</title>
     <desc lang="id">Temui para bintang modeling musim ini dan mereka yang sedang dalam perjalanan menuju ketenaran mode internasional. Gadis-gadis yang paling diminati dari seluruh dunia dan kisah-kisah mereka yang menarik</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="FightSports.id">
-    <title lang="id">Macho: The Hector Camacho Story: Episode 1</title>
-    <desc lang="id">Seri ini mengulas secara mendalam tentang kemunculan, kejatuhan, dan kematian tragis salah satu juara tinju paling berwarna. Kecepatan, gerakan kaki &amp; kekuatan Hector Camacho menjadikannya petinju yang patut diperhitungkan.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="FightSports.id">
     <title lang="id">Tuesday Night Fights: Hector Camacho vs. Heath Todd</title>
     <desc lang="id">FIGHT SPORTS menayangkan kembali beberapa pertarungan terbaik Hector Camacho dari seri legendaris USA's Tuesday Night Fights, bersamaan dengan seri dokumenter baru kami Macho:</desc>
@@ -6128,18 +6028,6 @@
   <programme start="20261226060000 +0700" stop="20261226070000 +0700" channel="FightSports.id">
     <title lang="id">FS MMA: Mariusz Pudzianowski vs. Artur Szpilka</title>
     <desc lang="id">Aksi bela diri campuran terbaik dari berbagai belahan dunia, mempertemukan petarung tangguh dengan gaya unik dalam pertarungan seru dan menegangkan.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225051500 +0700" channel="France24.id">
-    <title lang="id">News</title>
-    <desc lang="id">Buletin berita internasional, disajikan langsung dari ruang redaksi.</desc>
-  </programme>
-  <programme start="20261225051500 +0700" stop="20261225052100 +0700" channel="France24.id">
-    <title lang="id">Entre Nous</title>
-    <desc lang="id">Program diskusi ringan yang membahas isu sehari-hari dan fenomena sosial dari perspektif personal dan profesional.</desc>
-  </programme>
-  <programme start="20261225052100 +0700" stop="20261225053000 +0700" channel="France24.id">
-    <title lang="id">Focus</title>
-    <desc lang="id">Program Focus kami menghadirkan laporan eksklusif dari seluruh dunia.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225054500 +0700" channel="France24.id">
     <title lang="id">News</title>
@@ -6549,10 +6437,6 @@
     <title lang="id">Entr</title>
     <desc lang="id">ENTR, sebuah program unik yang dibuat oleh para jurnalis muda dari seluruh Eropa.</desc>
   </programme>
-  <programme start="20261225034000 +0700" stop="20261225051000 +0700" channel="Galaxy.id">
-    <title lang="id">Burial Ground Massacre</title>
-    <desc lang="id">Sekelompok mahasiswa bermalam di sebuah mansion tua angker dan mendapati diri mereka diawasi oleh seorang penguntit yang berusaha merebut kembali artefak kuno suku asli Amerika yang tersimpan di sana</desc>
-  </programme>
   <programme start="20261225051000 +0700" stop="20261225062000 +0700" channel="Galaxy.id">
     <title lang="id">Wicked Games</title>
     <desc lang="id">Seorang wanita dan pacarnya menjadi target permainan mematikan ketika mereka kembali ke rumah keluarga yang penuh rahasia kelam dan kekerasan</desc>
@@ -6624,10 +6508,6 @@
   <programme start="20261226065500 +0700" stop="20261226082000 +0700" channel="Galaxy.id">
     <title lang="id">Riot</title>
     <desc lang="id">Seorang petugas polisi sengaja masuk penjara untuk membalas dendam terhadap seorang kriminal kejam, tetapi ia segera menyadari bahwa bertahan hidup di dalam jauh lebih sulit dari yang dibayangkannya.</desc>
-  </programme>
-  <programme start="20261225040000 +0700" stop="20261225053500 +0700" channel="GalaxyPremium.id">
-    <title lang="id">The Dark Tower (2017)</title>
-    <desc lang="id">Seorang bocah yang dihantui oleh bayangan menara kegelapan dari dunia paralel bekerja sama dengan penjaga menara untuk mencegah mahluk jahat yang ingin menghancurkan menara tersebut dan membuka gerbang neraka</desc>
   </programme>
   <programme start="20261225053500 +0700" stop="20261225070000 +0700" channel="GalaxyPremium.id">
     <title lang="id">The One (2001)</title>
@@ -6764,10 +6644,6 @@
   <programme start="20261226060000 +0700" stop="20261226080000 +0700" channel="GTV.id">
     <title lang="id">Janji Seorang Ibu</title>
     <desc lang="id">GTV bersama menyajikan dunia hiburan &amp; informasi yang berwawasan global dengan program - program pilihan terbaik</desc>
-  </programme>
-  <programme start="20261225045000 +0700" stop="20261225051500 +0700" channel="HGTV.id">
-    <title lang="id">House Hunters International S206 - Eps. 7</title>
-    <desc lang="id">Setelah bertahun-tahun menjadi jaksa Dallas, seorang wanita dan suaminya pindah ke destinasi liburan favorit mereka di San José del Cabo, Meksiko.</desc>
   </programme>
   <programme start="20261225051500 +0700" stop="20261225054000 +0700" channel="HGTV.id">
     <title lang="id">House Hunters S266 - Eps. 1</title>
@@ -7084,10 +6960,6 @@
   <programme start="20261226061500 +0700" stop="20261226080000 +0700" channel="HitsMovies.id">
     <title lang="id">Kung Fu Panda 3</title>
     <desc lang="id">Dalam film Kung Fu Panda terbesar dan paling keren sejauh ini, Po harus melatih desa panda yang ceroboh dan suka bersenang-senang untuk mengalahkan penjahat supranatural yang mengancam menghancurkan Kung Fu.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="HITSNow.id">
-    <title lang="id">Entertainment Tonight</title>
-    <desc lang="id">Otoritas utama dalam berita hiburan terkini sejak debutnya, ENTERTAINMENT TONIGHT adalah majalah berita hiburan sindikasi No. 1 di dunia.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225063000 +0700" channel="HITSNow.id">
     <title lang="id">America's Got Talent S21 - Eps. 15</title>
@@ -7417,10 +7289,6 @@
     <title lang="id">Breaking News</title>
     <desc lang="id">Breaking News menghadirkan perkembangan terbaru konflik amerika serikat dan israel melawan iran yang memicu ketegangan besar di kawasan timur tengah.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="iNews.id">
-    <title lang="id">Breaking Goals</title>
-    <desc lang="id">Saksikan Breaking Goals, program olahraga pilihan yang menyajikan ulasan mendalam, highlights pertandingan, dan kabar terkini dunia sport.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225063000 +0700" channel="iNews.id">
     <title lang="id">Breaking News</title>
     <desc lang="id">Breaking News menghadirkan perkembangan terbaru konflik amerika serikat dan israel melawan iran yang memicu ketegangan besar di kawasan timur tengah.</desc>
@@ -7536,10 +7404,6 @@
   <programme start="20261226060000 +0700" stop="20261226070000 +0700" channel="iNews.id">
     <title lang="id">iNews Files</title>
     <desc lang="id">Program dokumenter investigasi yang mengangkat current issue seputar sosial kemasyarakatan dan kriminalitas yang dikemas secara indepth-investigasi</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="JakTV.id">
-    <title lang="id">Skakmat</title>
-    <desc lang="id">Program talkshow investigatif atau bincang-bincang hangat yang mengupas tuntas isu viral dan narasumber menarik secara tajam.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225070000 +0700" channel="JakTV.id">
     <title lang="id">Sign Off</title>
@@ -7680,10 +7544,6 @@
   <programme start="20261226053000 +0700" stop="20261226080000 +0700" channel="JakTV.id">
     <title lang="id">Sign Off</title>
     <desc lang="id">Sign Off</desc>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Malam</title>
-    <desc lang="id">Program berita yang hadir untuk menemani hari Anda yang akan menampilkan berbagai informasi berita di dunia.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="KompasTV.id">
     <title lang="id">Breaking News</title>
@@ -7976,10 +7836,6 @@
   <programme start="20261226063000 +0700" stop="20261226070000 +0700" channel="MAXEats.id">
     <title lang="id">Colenak</title>
     <desc lang="id">Program kuliner tematik bersama Anastasya Khosasih yang memesan makanan melalui layanan online. Apakah Anastasya akan Colenak atau tidak makanan itu?</desc>
-  </programme>
-  <programme start="20261225040000 +0700" stop="20261225053000 +0700" channel="MAXKids.id">
-    <title lang="id">Laskar Pelangi 2</title>
-    <desc lang="id">Ikal dan Arai menjalani hari-hari menimba ilmu di Sorbonne. Ikal mengambil master ekonomi sementara Arai berkutat dengan ilmu biologi. Di antara harapan ayah Ikal yang menghendaki mereka menjadi ahli pupuk dan apoteker.</desc>
   </programme>
   <programme start="20261225040000 +0700" stop="20261225054500 +0700" channel="MAXKids.id">
     <title lang="id">Rasyah The Wonder Kid</title>
@@ -8785,10 +8641,6 @@
     <title lang="id">Bisik Hati Lara</title>
     <desc lang="id">LARA sebagai anak sulung, tak punya pilihan selain harus mencari pekerjaan tambahan, demi adik satu- satunya, LENA, bisa melanjutkan SMA nya sampai lulus, sembari memastikan terapi pengobatan Ibu.</desc>
   </programme>
-  <programme start="20261225050500 +0700" stop="20261225053000 +0700" channel="MetroTV.id">
-    <title lang="id">Metro Xinwen</title>
-    <desc lang="id">Program berita berbahasa Mandarin yang hadir di tengah masyarakat sebagai wujud penghargaan tertinggi terhadap pluralisme di Indonesia. Hanya di Metro TV.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="MetroTV.id">
     <title lang="id">Metro Sport</title>
     <desc lang="id">Metro Sport memberikan beragam informasi terkini dari dunia olahraga - baik nasional maupun internasional. Ulasan pertandingan - profil atlet hingga isu seputar dunia olahraga disajikan untuk memenuhi kebutuhan informasi anda.</desc>
@@ -9209,10 +9061,6 @@
     <title lang="id">Christmas Celebration 2026</title>
     <desc lang="id">Perayaan spesial Natal 2026 yang menghadirkan kemeriahan panggung musik, lantunan lagu pujian penuh damai, serta refleksi kasih dan kebersamaan bersama para pengisi acara ternama.</desc>
   </programme>
-  <programme start="20261225050109 +0700" stop="20261225053111 +0700" channel="Moonbug.id">
-    <title lang="id">Antiks</title>
-    <desc lang="id">Bergabunglah dengan dua semut saudara Joey &amp; Boo yang memiliki selera makan yang besar dan tingkat kehancuran massal yang sangat kecil.</desc>
-  </programme>
   <programme start="20261225053111 +0700" stop="20261225060051 +0700" channel="Moonbug.id">
     <title lang="id">Antiks</title>
     <desc lang="id">Bergabunglah dengan dua semut saudara Joey &amp; Boo yang memiliki selera makan yang besar dan tingkat kehancuran massal yang sangat kecil.</desc>
@@ -9412,10 +9260,6 @@
   <programme start="20261226065805 +0700" stop="20261226085836 +0700" channel="Moonbug.id">
     <title lang="id">Little Baby Bum: Lullabies</title>
     <desc lang="id">Little Baby Bum hadir untuk membantu Anda tertidur; dengan lagu pengantar tidur animasi yang menenangkan dan rileks.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="MQTV.id">
-    <title lang="id">Murottal Al Quran</title>
-    <desc lang="id">MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225063000 +0700" channel="MQTV.id">
     <title lang="id">Menggapai Cinta Allah Aa Gym</title>
@@ -9645,10 +9489,6 @@
     <title lang="id">Tabligh</title>
     <desc lang="id">Tausyiah Pengajian Akbar oleh Al-ustadz Nur Kholid Syaifulloh, Lc., M.Hum</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="MusikIndonesia.id">
-    <title lang="id">Mixtape</title>
-    <desc lang="id">Program dengan kompilasi video klip untuk menemani hari Anda.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="MusikIndonesia.id">
     <title lang="id">Music Update S2</title>
     <desc lang="id">Program musik terbaru yang akan menemani waktu luang Anda.</desc>
@@ -9869,10 +9709,6 @@
     <title lang="id">Wheely</title>
     <desc lang="id">Wheely, mobil taksi amatir berjuang untuk menyelamatkan gadis supermodel impiannya dari penculikan monster truk seorang bos sindikat penjahat yang besar.</desc>
   </programme>
-  <programme start="20261225045743 +0700" stop="20261225052241 +0700" channel="NewTVComprehensive.id">
-    <title lang="id">Path To Shared Prosperity</title>
-    <desc lang="id">NEWTV Comprehensive adalah saluran televisi China dimiliki oleh stasiun televisi nasional China, CCTV. Ditujukan untuk pasar internasional, saluran ini menyiarkan program dalam bahasa Mandarin untuk menghibur masyarakat China.</desc>
-  </programme>
   <programme start="20261225052241 +0700" stop="20261225054738 +0700" channel="NewTVComprehensive.id">
     <title lang="id">Path To Shared Prosperity</title>
     <desc lang="id">NEWTV Comprehensive adalah saluran televisi China dimiliki oleh stasiun televisi nasional China, CCTV. Ditujukan untuk pasar internasional, saluran ini menyiarkan program dalam bahasa Mandarin untuk menghibur masyarakat China.</desc>
@@ -10044,10 +9880,6 @@
   <programme start="20261226061135 +0700" stop="20261226114248 +0700" channel="NewTVComprehensive.id">
     <title lang="id">Evening News</title>
     <desc lang="id">Program dokumenter dan edukatif  yang mengeksplorasi kemakmuran bersama dalam berbagai aspek kehidupan. Program ini mengupas bagaimana komunitas, bisnis, dan pemerintah di berbagai belahan dunia.</desc>
-  </programme>
-  <programme start="20261225045537 +0700" stop="20261225052055 +0700" channel="NewTVFinance.id">
-    <title lang="id">Consumption Proposition</title>
-    <desc lang="id">Consumption Proposition - Pantauan Pasar Pra-Liburan: Sibuk Menimbun Buah dan Kacang untuk Tahun Baru</desc>
   </programme>
   <programme start="20261225052055 +0700" stop="20261225054613 +0700" channel="NewTVFinance.id">
     <title lang="id">Consumption Proposition</title>
@@ -10280,18 +10112,6 @@
   <programme start="20261226063700 +0700" stop="20261226075400 +0700" channel="NewTVVariety.id">
     <title lang="id">Lucky Break</title>
     <desc lang="id">Menghadirkan sentuhan baru pada formula komedi romantis yang klasik dan kini kembali populer.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225051500 +0700" channel="NHKWorldJapan.id">
-    <title lang="id">NHK Newsline</title>
-    <desc lang="id">NHK Newsline menyajikan berita terbaru dari Jepang, Asia, dan seluruh dunia. Tim kami meliput berita-berita terkini dan perkembangan besar, dengan pembawa acara tepercaya untuk menyatukan semuanya.</desc>
-  </programme>
-  <programme start="20261225051500 +0700" stop="20261225052500 +0700" channel="NHKWorldJapan.id">
-    <title lang="id">Matsuri: The Heartbeat Of Japan</title>
-    <desc lang="id">Festival tradisional yang disebut matsuri dapat ditemukan di seluruh Jepang. Dalam seri ini, kami menyajikan beragam matsuri dan persiapan yang dilakukan menjelang festival tersebut.</desc>
-  </programme>
-  <programme start="20261225052500 +0700" stop="20261225053000 +0700" channel="NHKWorldJapan.id">
-    <title lang="id">1/2: People Who Don't Drink</title>
-    <desc lang="id">Tren gaya hidup "sober curious" di Jepang; alasan dan cara mereka menikmati hidup tanpa alkohol.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="NHKWorldJapan.id">
     <title lang="id">Today's Close-Up</title>
@@ -10629,26 +10449,6 @@
     <title lang="id">Frontrunners</title>
     <desc lang="id">Menyoroti para profesional yang berada di garis terdepan dalam bidangnya. Kami menampilkan karya mereka yang luar biasa, menemukan motivasi mereka, dan mempelajari tantangan yang mereka hadapi.</desc>
   </programme>
-  <programme start="20261225050500 +0700" stop="20261225051000 +0700" channel="NickJunior.id">
-    <title lang="id">Peppa Pig - Eps.321</title>
-    <desc lang="id">Peppa menjalani keseharian bersama keluarga dan teman-temannya dengan penuh keceriaan. Setiap episode menampilkan pengalaman sederhana yang mengajarkan nilai keluarga dan persahabatan.</desc>
-  </programme>
-  <programme start="20261225051000 +0700" stop="20261225051500 +0700" channel="NickJunior.id">
-    <title lang="id">Peppa Pig - Eps.322</title>
-    <desc lang="id">Peppa menjalani keseharian bersama keluarga dan teman-temannya dengan penuh keceriaan. Setiap episode menampilkan pengalaman sederhana yang mengajarkan nilai keluarga dan persahabatan.</desc>
-  </programme>
-  <programme start="20261225051500 +0700" stop="20261225052000 +0700" channel="NickJunior.id">
-    <title lang="id">Peppa Pig - Eps.323</title>
-    <desc lang="id">Peppa menjalani keseharian bersama keluarga dan teman-temannya dengan penuh keceriaan. Setiap episode menampilkan pengalaman sederhana yang mengajarkan nilai keluarga dan persahabatan.</desc>
-  </programme>
-  <programme start="20261225052000 +0700" stop="20261225052500 +0700" channel="NickJunior.id">
-    <title lang="id">Peppa Pig - Eps.324</title>
-    <desc lang="id">Peppa menjalani keseharian bersama keluarga dan teman-temannya dengan penuh keceriaan. Setiap episode menampilkan pengalaman sederhana yang mengajarkan nilai keluarga dan persahabatan.</desc>
-  </programme>
-  <programme start="20261225052500 +0700" stop="20261225053000 +0700" channel="NickJunior.id">
-    <title lang="id">Peppa Pig - Eps.325</title>
-    <desc lang="id">Peppa menjalani keseharian bersama keluarga dan teman-temannya dengan penuh keceriaan. Setiap episode menampilkan pengalaman sederhana yang mengajarkan nilai keluarga dan persahabatan.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225055000 +0700" channel="NickJunior.id">
     <title lang="id">Dora - Eps.310</title>
     <desc lang="id">Dora si penjelajah muda memulai petualangan baru dengan teman-temannya. Ia memecahkan teka-teki, menjelajah alam, dan mengajak penonton belajar bahasa serta berpikir kritis.</desc>
@@ -10965,10 +10765,6 @@
     <title lang="id">Barbapapa - One Big Happy Family! - Eps.202</title>
     <desc lang="id">Keluarga Barbapapa hidup harmonis dengan kemampuan berubah bentuk untuk membantu sesama. Mereka menjelajah, belajar menjaga lingkungan, serta menanamkan nilai kebersamaan dan kreativitas.</desc>
   </programme>
-  <programme start="20261225045500 +0700" stop="20261225051500 +0700" channel="Nickelodeon.id">
-    <title lang="id">The Loud House - Eps.112</title>
-    <desc lang="id">Lincoln Loud bertahan sebagai satu-satunya anak laki-laki di antara sepuluh saudari dengan kepribadian unik, memicu kekacauan kocak sekaligus kisah hangat tentang kerja sama, kreativitas, dan keluarga besar.</desc>
-  </programme>
   <programme start="20261225051500 +0700" stop="20261225054000 +0700" channel="Nickelodeon.id">
     <title lang="id">The Marsupilamis - Eps.117</title>
     <desc lang="id">Petualangan keluarga Marsupilami di hutan Palombia menampilkan aksi lincah, humor slapstick, dan misi melindungi habitat mereka dari ancaman manusia, sambil merayakan persahabatan serta keberanian.</desc>
@@ -11245,10 +11041,6 @@
     <title lang="id">Spongebob Squarepants - Eps.221</title>
     <desc lang="id">SpongeBob menjalani hari-hari penuh tawa di Bikini Bottom bersama Patrick, Squidward, dan Mr. Krabs, menghadapi kejadian konyol di Krusty Krab serta petualangan absurd yang selalu berujung kekacauan lucu.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="PhoenixChinese.id">
-    <title lang="id">Bank Of China</title>
-    <desc lang="id">Analisis pasar keuangan, wawasan perbankan, dan perkembangan ekonomi, yang sering menampilkan wawasan dari Bank of China (Hong Kong).</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="PhoenixChinese.id">
     <title lang="id">Yiling News Talk</title>
     <desc lang="id">Serangkaian program unggulan di jam tayang utama dari Senin hingga Jumat malam yang membahas politik lintas selat, sosial, ekonomi, keuangan, diplomasi, dan urusan militer.</desc>
@@ -11450,14 +11242,6 @@
     <desc lang="id">Program berita terkini tentang titik panas dan perselisihan di berbagai wilayah dunia.</desc>
   </programme>
   <programme start="20261226065700 +0700" stop="20261226070000 +0700" channel="PhoenixChinese.id">
-    <title lang="id">Phoenix Weather Forecast</title>
-    <desc lang="id">Program prakiraan cuaca harian yang menampilkan informasi lengkap kondisi iklim, suhu, angin, dan peringatan dini untuk kawasan Asia dan dunia.</desc>
-  </programme>
-  <programme start="20261225050000 +0700" stop="20261225052700 +0700" channel="PhoenixInfoNews.id">
-    <title lang="id">Sunshine Insurance Group Phoenix Focus</title>
-    <desc lang="id">Program tematik yang mendalami isu spesifik di bidang politik, ekonomi, maupun sosial dengan perspektif kritis dan berimbang.</desc>
-  </programme>
-  <programme start="20261225052700 +0700" stop="20261225053000 +0700" channel="PhoenixInfoNews.id">
     <title lang="id">Phoenix Weather Forecast</title>
     <desc lang="id">Program prakiraan cuaca harian yang menampilkan informasi lengkap kondisi iklim, suhu, angin, dan peringatan dini untuk kawasan Asia dan dunia.</desc>
   </programme>
@@ -12009,10 +11793,6 @@
     <title lang="id">Sign Off</title>
     <desc lang="id">Sign Off</desc>
   </programme>
-  <programme start="20261225042500 +0700" stop="20261225052510 +0700" channel="ShenzhenTV.id">
-    <title lang="id">Direct Broadcasting Of Hongkong,Macou,And Taiwan</title>
-    <desc lang="id">Shenzen TV merupakan saluran hiburan televisi  dari negara China  yang menyiarkan musik, berita, hiburan dan acara bincang-bincang</desc>
-  </programme>
   <programme start="20261225052510 +0700" stop="20261225061500 +0700" channel="ShenzhenTV.id">
     <title lang="id">Let'S Go Outdoor</title>
     <desc lang="id">Shenzen TV merupakan saluran hiburan televisi  dari negara China  yang menyiarkan musik, berita, hiburan dan acara bincang-bincang</desc>
@@ -12156,10 +11936,6 @@
   <programme start="20261226064500 +0700" stop="20261226071500 +0700" channel="ShenzhenTV.id">
     <title lang="id">Reveal Time</title>
     <desc lang="id">Shenzen TV merupakan saluran hiburan televisi  dari negara China  yang menyiarkan musik, berita, hiburan dan acara bincang-bincang</desc>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="SindoNews.id">
-    <title lang="id">Sindo Malam</title>
-    <desc lang="id">Siaran berita harian dari Sindo News, menghadirkan liputan aktual, analisis, dan opini terkait isu nasional yang sedang hangat diperbincangkan.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225063000 +0700" channel="SindoNews.id">
     <title lang="id">The Prime Show</title>
@@ -12548,10 +12324,6 @@
   <programme start="20261226063000 +0700" stop="20261226080500 +0700" channel="StudioUniversal.id">
     <title lang="id">Mr. Bean's Holiday</title>
     <desc lang="id">Mr. Bean memenangkan perjalanan ke Cannes di mana ia tanpa sengaja memisahkan seorang anak laki-laki dari ayahnya dan harus membantu keduanya untuk bersatu kembali.</desc>
-  </programme>
-  <programme start="20261225050300 +0700" stop="20261225053000 +0700" channel="TheIndonesiaChannel.id">
-    <title lang="id">Indonesia Hotspots</title>
-    <desc lang="id">Panduan informasi wisata tentang destinasi populer maupun tempat-tempat tersembunyi di negara ini.</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225070000 +0700" channel="TheIndonesiaChannel.id">
     <title lang="id">The Home Team</title>
@@ -12972,10 +12744,6 @@
   <programme start="20261226064500 +0700" stop="20261226072000 +0700" channel="TransTV.id">
     <title lang="id">Lacak Kriminal</title>
     <desc lang="id">Kami menyajikan berita hukum dan kriminal meliputi korupsi, narkoba, kronologi hingga persidangan terbaru dan terkini.</desc>
-  </programme>
-  <programme start="20261225043000 +0700" stop="20261225053000 +0700" channel="TVMU.id">
-    <title lang="id">Berita tvMu</title>
-    <desc lang="id">Berita tvMu merupakan sajian informasi yang cerdas dan mencerahkan baik berita nasional maupun persyarikatan Muhammadiyah</desc>
   </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="TVMU.id">
     <title lang="id">Sign Off</title>
@@ -13489,10 +13257,6 @@
     <title lang="id">Late Night Vision</title>
     <desc lang="id">Ikuti pembaruan berita terbaru di TVBS-News.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="TVRI.id">
-    <title lang="id">Monitor Olahraga Malam</title>
-    <desc lang="id">TVRI adalah media publik dengan integritas tinggi untuk menyuarakan berbagai nilai, budaya, dan keberagaman yang menjadi kebanggaan Indonesia melalui konten programnya yang berkualitas ke seluruh lapisan masyarakat.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225063000 +0700" channel="TVRI.id">
     <title lang="id">Warung Pengkolan</title>
     <desc lang="id">TVRI adalah media publik dengan integritas tinggi untuk menyuarakan berbagai nilai, budaya, dan keberagaman yang menjadi kebanggaan Indonesia melalui konten programnya yang berkualitas ke seluruh lapisan masyarakat.</desc>
@@ -13961,10 +13725,6 @@
     <title lang="id">Inspiring Indonesia</title>
     <desc lang="id">The show highlights inspiring people -individuals who through their actions, professions, or values make a positive impact in their communities.</desc>
   </programme>
-  <programme start="20261225050000 +0700" stop="20261225053000 +0700" channel="UChannel.id">
-    <title lang="id">Menikmati Hidup</title>
-    <desc lang="id">U-Channel merupakan stasiun televisi religi yang menghadirkan berbagai program dan informasi bagi umat Kristiani.</desc>
-  </programme>
   <programme start="20261225053000 +0700" stop="20261225060000 +0700" channel="UChannel.id">
     <title lang="id">Ancient Secret</title>
     <desc lang="id">U-Channel merupakan stasiun televisi religi yang menghadirkan berbagai program dan informasi bagi umat Kristiani.</desc>
@@ -14388,10 +14148,6 @@
   <programme start="20261226065000 +0700" stop="20261226083500 +0700" channel="WarnerTV.id">
     <title lang="id">The 15:17 To Paris</title>
     <desc lang="id">Diangkat dari kisah nyata tiga sahabat asal Amerika yang menggagalkan aksi terorisme bersenjata di dalam kereta cepat menuju Paris, menyoroti perjalanan persahabatan serta keberanian mereka.</desc>
-  </programme>
-  <programme start="20261225042500 +0700" stop="20261225051500 +0700" channel="ZhejiangInt.id">
-    <title lang="id">Simple Days</title>
-    <desc lang="id">Mengisahkan pasangan muda yang memutuskan bercerai untuk menolak campur tangan kedua orang tua mereka dalam keluarga kecil mereka. Setelah perceraian, mereka tumbuh dan belajar menghadapi kehidupan keluarga secara mandiri.</desc>
   </programme>
   <programme start="20261225051500 +0700" stop="20261225060000 +0700" channel="ZhejiangInt.id">
     <title lang="id">Simple Days</title>
