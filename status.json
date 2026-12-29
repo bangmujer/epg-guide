@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-29T08:12:11+07:00",
+  "generated_at": "2026-12-30T05:47:05+07:00",
   "timezone": "Asia/Jakarta",
   "days_requested": 6,
   "mode": "refresh",
   "merged": {
-    "channels": 187,
-    "programmes": 9560,
-    "horizon_until": "2026-12-31T09:00:00+07:00"
+    "channels": 186,
+    "programmes": 6718,
+    "horizon_until": "2026-12-31T08:00:00+07:00"
   },
   "sources": {
     "rctiplus": {
       "ok": true,
       "channels": 4,
-      "programmes": 61,
-      "seconds": 3.3
+      "programmes": 69,
+      "seconds": 2.9
     },
     "maxstream": {
       "ok": true,
       "channels": 89,
-      "programmes": 3984,
-      "seconds": 38.6
+      "programmes": 4185,
+      "seconds": 38.5
     }
   }
 }
