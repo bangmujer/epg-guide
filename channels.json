@@ -4,14 +4,14 @@
     "name": "ABC Australia",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/MPzFu1qaq-Eb4TFUuK0ZSRCn4hU=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7150/2de77e.png",
-    "programmes": 55
+    "programmes": 44
   },
   {
     "id": "afn.id",
     "name": "afn",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_3q4th1ok/carousel_xxxhdpi.webp",
-    "programmes": 53
+    "programmes": 54
   },
   {
     "id": "AlQuranAlKareem.id",
@@ -32,7 +32,7 @@
     "name": "Animal Planet",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_oyquzepi/carousel_xxxhdpi.webp",
-    "programmes": 35
+    "programmes": 38
   },
   {
     "id": "ANTARATV.id",
@@ -46,21 +46,21 @@
     "name": "Arirang",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/V98kFWE8kSX24xbgPmdAn7IWqRQ=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6784/b9cb20.png",
-    "programmes": 77
+    "programmes": 65
   },
   {
     "id": "BBCNews.id",
     "name": "BBC News",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_14pjqs63/carousel_xxxhdpi.webp",
-    "programmes": 68
+    "programmes": 62
   },
   {
     "id": "BeritaSatu.id",
     "name": "Berita Satu",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/-JKk3iTPeveKEwzEcluCSm4lMts=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18280/c7fc8f.png",
-    "programmes": 29
+    "programmes": 36
   },
   {
     "id": "BioskopIndonesia.id",
@@ -74,28 +74,28 @@
     "name": "BTV",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/853/513853-LOGO-l.png",
-    "programmes": 49
+    "programmes": 38
   },
   {
     "id": "CartoonNetwork.id",
     "name": "Cartoon Network",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_1lrqq4s0/carousel_xxxhdpi.webp",
-    "programmes": 49
+    "programmes": 53
   },
   {
     "id": "Cartoonito.id",
     "name": "Cartoonito",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_3x6829f7/carousel_xxxhdpi.webp",
-    "programmes": 51
+    "programmes": 53
   },
   {
     "id": "CCTV4.id",
     "name": "CCTV 4",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_xvxr7u43/carousel_xxxhdpi.webp",
-    "programmes": 53
+    "programmes": 52
   },
   {
     "id": "CGTNDocumentary.id",
@@ -116,7 +116,7 @@
     "name": "Chinese Drama",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_yvb8lpzs/carousel_xxxhdpi.webp",
-    "programmes": 47
+    "programmes": 40
   },
   {
     "id": "CinemaWorld.id",
@@ -126,53 +126,46 @@
     "programmes": 19
   },
   {
-    "id": "CNBCAsia.id",
-    "name": "CNBC Asia",
-    "source": "visionplus",
-    "logo": "https://www.visionplus.id/images/repository/384/600384-LOGO-l.png",
-    "programmes": 13
-  },
-  {
     "id": "CNBCIndonesia.id",
     "name": "CNBC Indonesia",
     "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_do3tuwa9/carousel_xxxhdpi.webp",
-    "programmes": 47
+    "programmes": 69
   },
   {
     "id": "CNNIndonesia.id",
     "name": "CNN Indonesia",
     "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_cavdcfwq/carousel_xxxhdpi.webp",
-    "programmes": 41
+    "programmes": 38
   },
   {
     "id": "CNNInternational.id",
     "name": "CNN International",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_455xkjp3/carousel_xxxhdpi.webp",
-    "programmes": 42
+    "programmes": 41
   },
   {
     "id": "DAAITV.id",
     "name": "DAAI TV",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/lEx6FCKyVU-Hy4b_dWa-0IXZVyA=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6482/e83fcf.png",
-    "programmes": 49
+    "programmes": 50
   },
   {
     "id": "DiscoveryAsia.id",
     "name": "Discovery Asia",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_nhmzmt8u/carousel_xxxhdpi.webp",
-    "programmes": 42
+    "programmes": 37
   },
   {
     "id": "DiscoveryChannel.id",
     "name": "Discovery Channel",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_efpv3846/carousel_xxxhdpi.webp",
-    "programmes": 39
+    "programmes": 36
   },
   {
     "id": "DMITV.id",
@@ -193,28 +186,21 @@
     "name": "Dunia Anak",
     "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_3wiy77wh/carousel_xxxhdpi.webp",
-    "programmes": 48
+    "programmes": 47
   },
   {
     "id": "DuniaLain.id",
     "name": "Dunia Lain",
     "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_s5oc8paq/carousel_xxxhdpi.webp",
-    "programmes": 46
-  },
-  {
-    "id": "DWTV.id",
-    "name": "DW-TV",
-    "source": "dens",
-    "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687504940_tvchannels_v1.jpg",
-    "programmes": 23
+    "programmes": 51
   },
   {
     "id": "Euronews.id",
     "name": "Euronews",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/3eOT2unns1b3eMS7uMPzJSIlYsI=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6412/c0e105.png",
-    "programmes": 115
+    "programmes": 122
   },
   {
     "id": "FashionTV.id",
@@ -228,140 +214,140 @@
     "name": "Fight Sports",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/658/658-LOGO-l.png",
-    "programmes": 32
+    "programmes": 36
   },
   {
     "id": "France24.id",
     "name": "France 24",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/224/514224-LOGO-l.png",
-    "programmes": 121
+    "programmes": 120
   },
   {
     "id": "Galaxy.id",
     "name": "GALAXY",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/617/617-LOGO-l.png",
-    "programmes": 21
+    "programmes": 20
   },
   {
     "id": "GalaxyPremium.id",
     "name": "GALAXY PREMIUM",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/616/616-LOGO-l.png",
-    "programmes": 18
+    "programmes": 17
   },
   {
     "id": "GTV.id",
     "name": "GTV",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/735/507735-LOGO-l.png",
-    "programmes": 25
+    "programmes": 21
   },
   {
     "id": "HGTV.id",
     "name": "HGTV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_uvp3wz05/carousel_xxxhdpi.webp",
-    "programmes": 51
+    "programmes": 53
   },
   {
     "id": "Hits.id",
     "name": "Hits",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/788/522788-LOGO-l.png",
-    "programmes": 37
+    "programmes": 34
   },
   {
     "id": "HitsMovies.id",
     "name": "Hits Movies",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/783/522783-LOGO-l.png",
-    "programmes": 15
+    "programmes": 14
   },
   {
     "id": "HITSNow.id",
     "name": "HITS Now",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/311/604311-LOGO-l.png",
-    "programmes": 35
+    "programmes": 31
   },
   {
     "id": "IDXChannel.id",
     "name": "IDX Channel",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_rfc1zphz/carousel_xxxhdpi.webp",
-    "programmes": 42
+    "programmes": 41
   },
   {
     "id": "IMC.id",
     "name": "IMC",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_blvd5qf0/carousel_xxxhdpi.webp",
-    "programmes": 20
+    "programmes": 19
   },
   {
     "id": "iNews.id",
     "name": "iNews",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/792/513792-LOGO-l.png",
-    "programmes": 34
+    "programmes": 30
   },
   {
     "id": "JakTV.id",
     "name": "Jaktv",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/10BeR50GodPzL51K7estpRcJqgA=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/5415/802b76.png",
-    "programmes": 58
+    "programmes": 53
   },
   {
     "id": "KompasTV.id",
     "name": "Kompas TV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_930nfsqj/carousel_xxxhdpi.webp",
-    "programmes": 30
+    "programmes": 31
   },
   {
     "id": "MAXEats.id",
     "name": "MAXEats",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_z7t4c568/carousel_xxxhdpi.webp",
-    "programmes": 57
+    "programmes": 56
   },
   {
     "id": "MAXKids.id",
     "name": "MAXKids",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_ynh2anw4/carousel_xxxhdpi.webp",
-    "programmes": 70
+    "programmes": 69
   },
   {
     "id": "MAXReels.id",
     "name": "MAXReels",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_psqdb637/carousel_xxxhdpi.webp",
-    "programmes": 52
+    "programmes": 44
   },
   {
     "id": "MAXSports.id",
     "name": "MAXSports",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_1u20u1ok/carousel_xxxhdpi.webp",
-    "programmes": 35
+    "programmes": 32
   },
   {
     "id": "MAXStreak.id",
     "name": "MAXStreak",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_720wy4x6/carousel_xxxhdpi.webp",
-    "programmes": 32
+    "programmes": 30
   },
   {
     "id": "MAXStreamTV.id",
     "name": "MAXStream TV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_ixad1kw8/carousel_xxxhdpi.webp",
-    "programmes": 45
+    "programmes": 46
   },
   {
     "id": "MetroTV.id",
@@ -375,35 +361,35 @@
     "name": "MNCTV",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/750/507750-LOGO-l.png",
-    "programmes": 20
+    "programmes": 15
   },
   {
     "id": "Moonbug.id",
     "name": "Moonbug",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/754/507754-LOGO-l.png",
-    "programmes": 62
+    "programmes": 61
   },
   {
     "id": "MQTV.id",
     "name": "MQTV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_voqn75wc/carousel_xxxhdpi.webp",
-    "programmes": 37
+    "programmes": 39
   },
   {
     "id": "MTATV.id",
     "name": "MTA TV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_5zvla2hz/carousel_xxxhdpi.webp",
-    "programmes": 28
+    "programmes": 30
   },
   {
     "id": "MusikIndonesia.id",
     "name": "Musik Indonesia",
     "source": "cubmu",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_qe3k01sq/carousel_xxxhdpi.webp",
-    "programmes": 36
+    "programmes": 39
   },
   {
     "id": "MyKidz.id",
@@ -417,70 +403,70 @@
     "name": "New TV Comprehensive",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_wz2sim1e/carousel_xxxhdpi.webp",
-    "programmes": 55
+    "programmes": 56
   },
   {
     "id": "NewTVFinance.id",
     "name": "New TV Finance",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_2xlnqlst/carousel_xxxhdpi.webp",
-    "programmes": 12
+    "programmes": 43
   },
   {
     "id": "NewTVVariety.id",
     "name": "New TV Variety",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_emchwlj8/carousel_xxxhdpi.webp",
-    "programmes": 31
+    "programmes": 23
   },
   {
     "id": "NHKWorldJapan.id",
     "name": "NHK WORLD-JAPAN",
     "source": "dens",
     "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg",
-    "programmes": 121
+    "programmes": 107
   },
   {
     "id": "NickJunior.id",
     "name": "Nick Junior",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_pz6xuyqn/carousel_xxxhdpi.webp",
-    "programmes": 153
+    "programmes": 140
   },
   {
     "id": "Nickelodeon.id",
     "name": "Nickelodeon",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_2sdk0nou/carousel_xxxhdpi.webp",
-    "programmes": 81
+    "programmes": 80
   },
   {
     "id": "PhoenixChinese.id",
     "name": "Phoenix Chinese",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_gtyd8oju/carousel_xxxhdpi.webp",
-    "programmes": 64
+    "programmes": 63
   },
   {
     "id": "PhoenixInfoNews.id",
     "name": "Phoenix Info News",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_40isuyzv/carousel_xxxhdpi.webp",
-    "programmes": 18
+    "programmes": 81
   },
   {
     "id": "RCTI.id",
     "name": "RCTI",
     "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/720/507720-LOGO-l.png",
-    "programmes": 20
+    "programmes": 17
   },
   {
     "id": "RockAction.id",
     "name": "Rock Action",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/786/522786-LOGO-l.png",
-    "programmes": 17
+    "programmes": 16
   },
   {
     "id": "RockEntertainment.id",
@@ -494,77 +480,77 @@
     "name": "Rodja TV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_9km1pl2v/carousel_xxxhdpi.webp",
-    "programmes": 27
+    "programmes": 25
   },
   {
     "id": "ShenzhenTV.id",
     "name": "Shenzhen TV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_uxjvyh90/carousel_xxxhdpi.webp",
-    "programmes": 41
+    "programmes": 43
   },
   {
     "id": "SinPoTV.id",
     "name": "Sin Po TV",
     "source": "vidio",
     "logo": "https://thumbor.prod.vidiocdn.com/HwIfmxOGLIKB03toopIzIgFbzAo=/120x120/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/19046/aaa3fa.png",
-    "programmes": 23
+    "programmes": 26
   },
   {
     "id": "SindoNews.id",
     "name": "SindoNews",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/263/514263-LOGO-l.png",
-    "programmes": 30
+    "programmes": 31
   },
   {
     "id": "SPOTV.id",
     "name": "SPOTV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_e9m9jzif/carousel_xxxhdpi.webp",
-    "programmes": 17
+    "programmes": 18
   },
   {
     "id": "SPOTV2.id",
     "name": "SpoTV 2",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/366/525366-LOGO-l.png",
-    "programmes": 25
+    "programmes": 29
   },
   {
     "id": "StudioUniversal.id",
     "name": "Studio Universal",
     "source": "visionplus",
     "logo": "https://www.visionplus.id/images/repository/883/575883-LOGO-l.png",
-    "programmes": 19
+    "programmes": 17
   },
   {
     "id": "TheIndonesiaChannel.id",
     "name": "The Indonesia Channel",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_cms3x58k/carousel_xxxhdpi.webp",
-    "programmes": 51
+    "programmes": 55
   },
   {
     "id": "TLC.id",
     "name": "TLC",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_57ujtr57/carousel_xxxhdpi.webp",
-    "programmes": 40
+    "programmes": 41
   },
   {
     "id": "TransTV.id",
     "name": "Trans TV",
     "source": "cubmu",
     "logo": "https://www.visionplus.id/images/repository/209/514209-LOGO-l.png",
-    "programmes": 31
+    "programmes": 36
   },
   {
     "id": "TVMU.id",
     "name": "TV MU",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_j93el3os/carousel_xxxhdpi.webp",
-    "programmes": 42
+    "programmes": 43
   },
   {
     "id": "TVMUI.id",
@@ -592,14 +578,14 @@
     "name": "TVRI",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_vu7lebet/carousel_xxxhdpi.webp",
-    "programmes": 76
+    "programmes": 66
   },
   {
     "id": "TVRIWorld.id",
     "name": "TVRI World",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_iu9ah7cu/carousel_xxxhdpi.webp",
-    "programmes": 45
+    "programmes": 55
   },
   {
     "id": "UChannel.id",
@@ -613,13 +599,13 @@
     "name": "Warner TV",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_meap4fi2/carousel_xxxhdpi.webp",
-    "programmes": 54
+    "programmes": 38
   },
   {
     "id": "ZhejiangInt.id",
     "name": "Zhejiang Int",
     "source": "maxstream",
     "logo": "https://images.maxstream.tv/sites/default/files/entry/0_r3bzcf53/carousel_xxxhdpi.webp",
-    "programmes": 41
+    "programmes": 43
   }
 ]
